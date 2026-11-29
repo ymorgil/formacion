@@ -22,18 +22,16 @@ nav:
    - Inicio: index.md
    - Inglés:
         - EOI: ingles/00-eoi.md
-        - 1 CTE Reading: ingles/01-cte.md
-        - 2 CTO Listening: ingles/02-cto.md
-        - 3 PCTE Writing: ingles/03-pcte.md
-        - 4 PCTO Speaking: ingles/04-pcto.md
-        - 5 Mediación: ingles/05-mediacion.md
-        - Gramática: ingles/06-gramatica.md
-        - Pronunciation: ingles/07-pronunciation.md
+        - 1 CTE Reading (3): ingles/01-cte.md
+        - 2 CTO Listening (3): ingles/02-cto.md
+        - 3 PCTE Writing (2): ingles/03-pcte.md
+        - 4 PCTO Speaking (2): ingles/04-pcto.md
+        - 5 Mediación (2): ingles/05-mediacion.md
+        - Vocabulary: ingles/06-vocabulary.md
+        - Gramática: ingles/07-gramatica.md
         - Phrasal Verbs: ingles/08-phrasal.md
-        - Tutor Claude: ingles/09-tutorclaude.md
-        - Vocabulary: ingles/10-vocabulary.md
-        - Dudas: ingles/11-dudas.md
-        - Recursos: ingles/99-recursos.md
+        - Pronunciation: ingles/09-pronunciation.md
+        - Tutor Claude: ingles/10-tutorclaude.md
    - AWS:
         - Listado: AWSedu/01-listado.md
         - Cursos: AWSedu/03cursosaws.md

@@ -114,20 +114,28 @@ El examen de certificación se organiza siempre en torno a **cinco actividades**
 |---|---|
 | ![Nivel Intermedio B1](../assets/img/eoi/eoi-b1.png) | ![Nivel Intermedio B2](../assets/img/eoi/eoi-01.png) |
 
-El examen se administra en **dos sesiones distintas**, pero cuenta como una sola prueba a efectos de calificación:
+<table>
+<thead><tr><th>Sesión</th><th>Actividad</th><th>Tarea</th><th>Nº</th><th>Qué hay que hacer</th></tr></thead>
+<tbody>
+<tr><td rowspan="9"><strong>✍️ Sesión escrita</strong><br>mismo día para todos</td><td rowspan="3"><a href="../01-cte/">CTE · Reading</a></td><td>T1</td><td>1</td><td>Relacionar o emparejar</td></tr>
+<tr><td>T2</td><td>2</td><td>Elección múltiple o completar huecos con banco de opciones</td></tr>
+<tr><td>T3</td><td>3</td><td>Verdadero / falso o pregunta abierta (máx. 3 palabras)</td></tr>
+<tr><td rowspan="3"><a href="../02-cto/">CTO · Listening</a></td><td>T1</td><td>4</td><td>Relacionar o emparejar</td></tr>
+<tr><td>T2</td><td>5</td><td>Elección múltiple, respuesta corta o completar (máx. 3 palabras)</td></tr>
+<tr><td>T3</td><td>6</td><td>Verdadero / falso o pregunta abierta (máx. 3 palabras)</td></tr>
+<tr><td rowspan="2"><a href="../03-pcte/">PCTE · Writing</a></td><td>T1</td><td>7</td><td>Email, carta, mensaje, blog… (B1 90-110 · B2 100-120 palabras)</td></tr>
+<tr><td>T2</td><td>8</td><td>Relato, ensayo, entrada de blog, informe… (B1 130-160 · B2 230-275 palabras)</td></tr>
+<tr><td><a href="../05-mediacion/">Mediación escrita</a></td><td>T1</td><td>11</td><td>Escribir un texto a partir de otro (B1 50-60 · B2 70-80 palabras)</td></tr>
+<tr><td rowspan="3"><strong>🗣️ Sesión oral</strong><br>en tu EOI, por turnos</td><td rowspan="2"><a href="../04-pcto/">PCTO · Speaking</a></td><td>T1</td><td>9</td><td>Monólogo (B1 3 + 3 min · B2 4 + 5 min)</td></tr>
+<tr><td>T2</td><td>10</td><td>Conversación en parejas (B1 4-5 min · B2 6-7 min)</td></tr>
+<tr><td><a href="../05-mediacion/">Mediación oral</a></td><td>T2</td><td>12</td><td>Monólogo a partir de un texto (5 min prep. · B1 2-3 · B2 3-4 min)</td></tr>
+</tbody>
+</table>
 
-1. **Sesión escrita (única y común)** Se realiza el mismo día para todos los aspirantes del mismo idioma y nivel, normalmente en un centro examinador designado. En esta sesión se evalúan de forma conjunta:
-      - Comprensión de textos escritos (CTE)
-      - Comprensión de textos orales (CTO) — el audio se reproduce en el aula para todos a la vez
-      - Producción y coproducción de textos escritos (PCTE)
-      - Mediación escrita (MED)
-      ![Las 5 actividades de lengua](../assets/img/eoi/eoi-00.png)
+**Sesión oral (por EOI y turno).** Cada Escuela Oficial de Idiomas organiza sus propios turnos y horarios dentro del periodo fijado por la convocatoria (finales de mayo y mediados de junio). Suele constar de un tiempo de **preparación previa** (lectura de las tarjetas/enunciados de la tarea) antes de entrar al aula, seguido de la intervención ante el tribunal. En esta sesión se evalúan:
 
-2. **Sesión oral (por EOI y turno)** Cada Escuela Oficial de Idiomas organiza sus propios turnos y horarios dentro del periodo fijado por la convocatoria (finales de mayo y mediados de junio). Suele constar de un tiempo de **preparación previa** (lectura de las tarjetas/enunciados de la tarea) antes de entrar al aula, seguido de la intervención ante el tribunal. En esta sesión se evalúan:
-      - Producción y coproducción de textos orales (EIO): monólogo + interacción
-      - Mediación oral (parte de MED)
-
-![Bloques del examen](../assets/img/eoi/bloques_examen.png)
+- Producción y coproducción de textos orales (PCTO): monólogo + interacción
+- Mediación oral
 
 ### Certificación
 La producción escrita y la producción oral se usan **rúbricas oficiales** publicadas como apéndices de cada convocatoria (**apéndices V-VIII**). Practicar con estas rúbricas delante, en lugar de solo "escribir y ya está", es una de las formas más eficaces de mejorar la nota rápidamente, porque permite auto-corregirse con los mismos criterios que usará el tribunal. Criterios:
@@ -159,27 +167,6 @@ Si **cualquiera** de las dos condiciones falla —aunque sea una sola actividad 
       9. **Olvidar la mediación por practicar solo comprensión y producción "puras".** Una mediación floja puede arrastrar la media por debajo de 6,5 aunque el resto vaya bien.
       10. **No practicar en las condiciones reales del examen** ( con cronómetro, escribiendo a mano si el examen es en papel).
 
-!!! example "Ejemplos de tareas reales por actividad"
-      **CTE — B2:** leer un artículo de opinión sobre teletrabajo y responder preguntas de opción múltiple sobre la postura del autor.
-
-      **CTE — C1:** leer un fragmento literario o un ensayo y responder preguntas sobre matices, ironía o intención del autor que no están dichos de forma explícita.
-
-      **CTO — B2:** escuchar una entrevista de radio y decidir si varias afirmaciones son verdaderas, falsas o no se mencionan.
-
-      **CTO — C1:** escuchar un fragmento de un debate con varios interlocutores y determinar de qué postura es partidario cada uno, incluyendo matices e ironías.
-
-      **PCTE — B2:** escribir un artículo de opinión para el blog del centro sobre las ventajas y desventajas de las redes sociales (150-200 palabras).
-
-      **PCTE — C1:** escribir un informe formal dirigido a un ayuntamiento proponiendo mejoras para el transporte público, con datos y argumentos (200-250 palabras).
-
-      **PCTO — B2:** defender una opinión sobre un tema de actualidad y responder a las objeciones del examinador.
-
-      **PCTO — C1:** debatir sobre un dilema ético o social con matices, cediendo y rebatiendo argumentos con fluidez.
-
-      **Mediación — B2:** resumir por escrito, para un lector que no tiene tiempo de leer el original, las ideas principales de un artículo de dos páginas.
-
-      **Mediación — C1:** explicar a alguien con una postura contraria los puntos clave de un texto polémico, manteniendo un tono neutral y matizado.
-
 !!! failure "Errores puede penalizar de forma muy distinta según el nivel del examen"
       | Tipo de "fallo" | En B2 | En C1 |
       |---|---|---|
@@ -189,19 +176,8 @@ Si **cualquiera** de las dos condiciones falla —aunque sea una sola actividad 
       | Registro inadecuado (informal en tarea formal)  | Penaliza de forma notable | Penaliza fuerte: el control del registro es central en C1 |
       | Uso de conectores simples (and, but, so)  | Insuficiente si es lo único que se usa | Insuficiente: se esperan conectores variados y precisos |
 
-## 💠 SESIÓN ESCRITA
-
-Cada actividad de la sesión escrita tiene su propia página con estrategia, consejos y errores:
-
-1. [CTE · Reading](01-cte.md)
-2. [CTO · Listening](02-cto.md)
-3. [PCTE · Writing](03-pcte.md)
-4. [Mediación escrita](05-mediacion.md)
-
 ## 💠 SESIÓN ORAL
 La prueba oral suele ser la que más nervios genera, precisamente porque no hay tiempo para "borrar y volver a empezar" como en Writing. Esta página se centra en cómo estructurar el monólogo, gestionar la interacción, resolver la mediación oral y controlar los nervios el día del examen.
-
-![Estrategia de lectura](../assets/img/eoi/eoi-08.png)
 
 1. **Tiempo de preparación:** antes de entrar al aula se entregan las tarjetas con las tareas (monólogo e interacción); hay unos minutos para leerlas y tomar notas breves (nunca frases completas, solo palabras clave).
 2. **Monólogo:** exposición individual sobre el tema asignado, con apoyo de una imagen, un gráfico o un guion de puntos, según el nivel.
@@ -210,16 +186,7 @@ La prueba oral suele ser la que más nervios genera, precisamente porque no hay 
 
 Durante el tiempo de **preparación** antes de entrar al aula (normalmente unos minutos, variable según la convocatoria y el nivel), es más eficaz anotar **palabras clave y conectores**, no frases completas. Escribir frases completas para leerlas después suena forzado y poco natural ante el tribunal; las palabras clave sirven de "andamiaje" mental sin caer en la lectura literal: 
 
-!!! success "Plantilla de planificación rápida"
-            Tema: ___________
-            Idea 1: ___________ (ejemplo: ___________)
-            Idea 2: ___________ (ejemplo: ___________)
-            Vocabulario específico que quiero usar: ___________
-            Conector de cierre: ___________
-            
-###  05 📑 PCTO (Speaking)
-
-### Task 1 Monólogo
+### PCTO Task 1 Monólogo
 !!! tip "Preparar de memoria una **estructura fija reutilizable** para cualquier tema (no un contenido memorizado, sino un esqueleto)"
 
 **ESTRUCTURA RECOMENDADA**
@@ -243,7 +210,7 @@ Muchas tareas de monólogo parten de una fotografía o un gráfico. Un esqueleto
     * **Another point worth mentioning is...** 
     * **To sum up, I would say that..."**
 
-### Task 2 Interacción
+### PCTO Task 2 Interacción
 !!! tip "Practicar este formato con un compañero de estudio, y no solo en solitario, es la única forma real de entrenar esta dinámica antes del examen."
 
 La interacción evalúa la capacidad de **mantener una conversación real con otro candidato**, no solo de responder preguntas aisladas: escuchar al interlocutor, reaccionar a lo que dice, y no limitarse a "monólogos alternos". En ese caso conviene tener presente:
@@ -345,7 +312,7 @@ No tiene que ser "perfecta" ni imitar un acento nativo concreto, pero sí ser **
       5. **¿Puedo pedir repetir la pregunta más de una vez?**
       Sí, aunque hacerlo de forma excesiva puede transmitir inseguridad. Si ocurre varias veces, puede ser señal de que conviene reforzar la comprensión oral antes del examen.
 
-## 🗓️ Recursos
+## 🧰 Recursos
 
 **Error común:** dedicar casi todo el tiempo a gramática y vocabulario (lo más "cómodo" de estudiar en solitario) y descuidar sistemáticamente speaking y writing, que son las destrezas que exigen salir de la zona de confort.
 
@@ -420,150 +387,122 @@ La sensación subjetiva de "voy mejorando" no siempre coincide con el progreso r
       5. **¿Merece la pena hacer un curso intensivo de última hora si he estudiado poco?**
       Puede ayudar a repasar formato y estrategia de examen, pero no sustituye meses de exposición real al idioma. Es más realista, si el tiempo es muy corto, priorizar según el punto "si quedan menos de 12 semanas" de este documento y ajustar expectativas sobre el resultado.
 
-## 🇬🇧 Resumen Gramatical
-El examen EOI pone el foco sobre todo en la **producción activa**, así que esta página prioriza ese enfoque.
+### 🗣️ Speaking
 
-!!! failure "Los cinco errores más penalizados, resumidos"
-    1. **Present Perfect con marcador de tiempo cerrado** (*I have been there last year* ❌).
-    2. **"Would" dentro de la cláusula "if"** (*If I would have known* ❌).
-    3. **Inversión mantenida en preguntas indirectas y reported speech** (*She asked what did I want* ❌).
-    4. **Verbos de estado en forma continua** (*I am loving this song* ❌ en registro neutro/formal, aunque en publicidad e inglés muy coloquial se vea).
-    5. **Concordancia de tercera persona en Present Simple olvidada** (*He go to work by bus* ❌).
+| Recurso | Descripción |
+|---|---|
+| [Speaky](https://www.speaky.com){target="_blank"} | Comunidad gratuita de intercambio de idiomas por texto y voz, más de 5 millones de usuarios |
+| [Tandem](https://www.tandem.net){target="_blank"} | App para encontrar hablantes nativos e intercambiar idiomas gratis |
+| [iTalki Community](https://www.italki.com){target="_blank"} | La sección "Community" es gratis: foros, preguntas y respuestas, y el Notebook para que nativos corrijan tus textos (las clases con profesor son de pago, pero no las necesitas) |
+| [British Council – Speaking](https://learnenglish.britishcouncil.org/skills/speaking){target="_blank"} | Actividades y consejos gratuitos para mejorar la expresión oral |
+| [Forvo](https://forvo.com){target="_blank"} | Pronunciación de palabras grabada por nativos de todo el mundo, consulta gratis |
+| [YouGlish](https://youglish.com){target="_blank"} | Busca cualquier palabra o frase y escucha a nativos reales pronunciándola en vídeos de YouTube, gratis |
+| [ConversationExchange](https://www.conversationexchange.com){target="_blank"} | Directorio gratuito para encontrar compañeros de intercambio por chat, voz o en persona |
+| [InterPals](https://www.interpals.net){target="_blank"} | Comunidad gratuita de amigos por correspondencia desde 1998, ideal para practicar escritura y conversación |
+| [MyLanguageExchange](https://www.mylanguageexchange.com){target="_blank"} | Otra comunidad gratuita clásica de intercambio de idiomas por texto, voz o vídeo |
+| [Speechling](https://speechling.com){target="_blank"} | Envía grabaciones de tu voz y recibe corrección de un coach humano gratis (unos 10 envíos al mes en el plan gratuito) |
 
-    Revisar mentalmente esta lista antes de entregar cualquier tarea escrita, y antes de hablar en la prueba oral, reduce de forma directa e inmediata el número de errores sistemáticos.
+### 📖 Reading
 
-### Tiempos verbales
-**PRESENTE**
+| Recurso | Descripción |
+|---|---|
+| [British Council – Reading](https://learnenglish.britishcouncil.org/skills/reading){target="_blank"} | Textos con preguntas de comprensión clasificados por nivel |
+| [News in Levels](https://www.newsinlevels.com){target="_blank"} | Noticias reales reescritas en 3 niveles de dificultad |
+| [Readworks](https://www.readworks.org){target="_blank"} | Textos no ficción con preguntas; ideal para práctica intensiva (requiere cuenta gratuita) |
+| [English E-Reader](https://english-e-reader.net){target="_blank"} | Lecturas graduadas gratuitas (clásicos adaptados) clasificadas por nivel A1–C1, para leer online o descargar |
+| [Breaking News English](https://www.breakingnewsenglish.com){target="_blank"} | Noticias en 7 niveles con ejercicios de vocabulario y comprensión |
+| [Simple English Wikipedia](https://simple.wikipedia.org){target="_blank"} | Wikipedia en inglés simplificado |
+| [Lingua.com](https://www.lingua.com/english/reading){target="_blank"} | Textos cortos con ejercicios de comprensión por nivel |
+| [Project Gutenberg](https://www.gutenberg.org){target="_blank"} | Más de 70.000 libros clásicos gratis y en su idioma original, ideal para C1-C2 |
+| [CommonLit](https://www.commonlit.org){target="_blank"} | Biblioteca de textos con preguntas de comprensión, 100% gratis para siempre (cuenta gratuita) |
+| [ReadTheory](https://readtheory.org){target="_blank"} | Ejercicios de comprensión lectora adaptativos y completamente gratis, se ajustan a tu nivel automáticamente |
 
-![Tiempos de presente](../assets/img/eoi/tiempos_presente.png)
+### ✍️ Writing
 
-!!! info "PRESENT SIMPLE"
-      - **Forma:** *I work / She works / I don't work / Does she work?*
-      - **Uso:** rutinas, hechos permanentes, verdades generales, horarios fijos.
-      - **Marcadores:** always, usually, often, every day, on Mondays.
-      - **Error típico:** olvidar la -s en tercera persona (*she work* ❌ → *she works* ✅), muy frecuente al hablar improvisando.
-      - **Consejo EOI:** en la interacción oral, usarlo mal en la primera frase da mala impresión inicial al examinador; conviene practicarlo hasta que sea reflejo.
-!!! info "PRESENT CONTINUOUS"
-      - **Forma:** *I am working / I am not working / Am I working?*
-      - **Uso:** acción en curso ahora mismo, o plan futuro ya confirmado con fecha.
-      - **Marcadores:** now, right now, at the moment, this week, tomorrow (si hay plan concreto).
-      - **Error típico:** usarlo con verbos de estado que normalmente no llevan -ing (*I am knowing* ❌ → *I know* ✅): like, want, know, believe, understand, need.
-      - **Consejo EOI:** para hablar de planes de futuro cercanos y confirmados es más natural que "will" (*I am meeting her tomorrow* frente a *I will meet her tomorrow*).
-!!! info "PRESENT PERFECT"
-      - **Forma:** *I have worked / I haven't worked / Have I worked?*
-      - **Uso:** experiencias de vida sin momento concreto, acciones recién terminadas, situaciones que empezaron en el pasado y continúan.
-      - **Marcadores:** already, yet, just, ever, never, since, for, recently.
-      - **Error típico:** confundirlo con el Past Simple cuando hay un momento concreto mencionado (*I have seen him yesterday* ❌ → *I saw him yesterday* ✅). Es el error número uno de los hablantes de español en todos los niveles.
-      - **Consejo EOI:** la regla práctica es: si hay una fecha, hora o momento concreto y cerrado → Past Simple. Si no hay momento concreto, o la acción conecta con el presente → Present Perfect.
-!!! info "PRESENT PERFECT CONTINUOUS"
-      - **Forma:** *I have been working / I haven't been working / Have I been working?*
-      - **Uso:** acción que empezó en el pasado y continúa ahora, con énfasis en la duración o el proceso.
-      - **Marcadores:** for, since, all day, lately, recently.
-      - **Error típico:** usarlo con verbos de estado (*I have been knowing him for years* ❌ → *I have known him for years* ✅).
-      - **Consejo EOI:** compararlo con Present Perfect simple: *I have painted the wall* (acabado, resultado visible) frente a *I have been painting the wall* (proceso, puede no estar acabado, hay pintura por el suelo).
+| Recurso | Descripción |
+|---|---|
+| [British Council – Writing](https://learnenglish.britishcouncil.org/skills/writing){target="_blank"} | Ejercicios de redacción con ejemplos y correcciones |
+| [HiNative](https://hinative.com){target="_blank"} | Escribe textos y recibe correcciones de nativos gratis (Lang-8 cerró en 2024 y se integró aquí) |
+| [Grammarly (versión gratuita)](https://www.grammarly.com){target="_blank"} | Corrector gramatical y de estilo; la versión gratuita ya corrige ortografía y gramática básica |
+| [Write & Improve (Cambridge)](https://writeandimprove.com){target="_blank"} | Herramienta oficial y gratuita de Cambridge para practicar redacción con feedback automático |
+| [Purdue OWL](https://owl.purdue.edu/owl/english_as_a_second_language){target="_blank"} | Guía exhaustiva y gratuita de gramática y redacción en inglés |
+| [TextRanch](https://textranch.com){target="_blank"} | Corrección de textos por editores nativos; incluye varias correcciones gratis al día |
+| [Hemingway Editor (versión web)](https://hemingwayapp.com){target="_blank"} | La versión de navegador es gratis y analiza la claridad y legibilidad de tu escritura (solo la app de escritorio es de pago) |
+| [LanguageTool](https://languagetool.org){target="_blank"} | Corrector gramatical gratis hasta 10.000 caracteres por revisión, sin necesidad de pagar |
+| [Ludwig.guru](https://ludwig.guru){target="_blank"} | Comprueba si una frase suena natural en inglés buscándola en millones de textos reales, gratis |
+| [Reverso Context](https://context.reverso.net){target="_blank"} | Busca expresiones en contexto con ejemplos reales traducidos, gratis |
 
-**PASADO** 
+### 🌐 Habilidades combinadas
 
-![Tiempos de pasado](../assets/img/eoi/tiempos_pasado.png)
+| Recurso | Qué incluye |
+|---|---|
+| [British Council – LearnEnglish](https://learnenglish.britishcouncil.org){target="_blank"} | Listening + Reading + Writing + Speaking + Gramática + Vocabulario, todo gratis |
+| [Coursera – English for Career Development](https://www.coursera.org/learn/careerdevelopment){target="_blank"} | Curso completo y gratuito de inglés profesional; al inscribirte elige "Full Course. No certificate" para no pagar nada |
+| [Cambridge English Online](https://www.cambridgeenglish.org/learning-english){target="_blank"} | Recursos gratuitos oficiales de Cambridge por nivel |
+| [Engoo Daily News](https://engoo.com/app/daily-news){target="_blank"} | Lecciones diarias de lectura gratis con vocabulario y preguntas (las clases con profesor de Engoo sí son de pago) |
+| [ESOL Courses](https://www.esolcourses.com){target="_blank"} | Web clásica de ESL con gramática, vocabulario, listening y quizzes, todo gratis |
+| [UsingEnglish.com](https://www.usingenglish.com){target="_blank"} | Gramática, vocabulario, ejercicios y foro de dudas, gratis |
+| [Perfect English Grammar](https://www.perfectenglishgrammar.com){target="_blank"} | Explicaciones claras de gramática con ejercicios gratis para practicar cada punto |
+| [Agenda Web](https://agendaweb.org){target="_blank"} | Cientos de ejercicios gratis de gramática, vocabulario, listening y reading por nivel |
+| [GCFGlobal – English as a Second Language](https://edu.gcfglobal.org/en/subjects/language-learning/){target="_blank"} | Cursos completos y gratuitos de una ONG educativa reconocida, con texto, vídeo e interactivos |
+| [English Page](https://www.englishpage.com){target="_blank"} | Lecciones y ejercicios gratuitos de gramática y todas las destrezas |
 
-!!! warning "PAST SIMPLE"
-      - **Forma:** *I worked / I didn't work / Did I work?* (verbos irregulares: went, saw, had...)
-      - **Uso:** acción terminada en un momento concreto del pasado. El tiempo narrativo por excelencia.
-      - **Marcadores:** yesterday, last week, ago, in 2010, when.
-      - **Error típico:** aplicar la regla de -ed a verbos irregulares (*goed* ❌ → *went* ✅). Los verbos irregulares hay que memorizarlos de forma activa, no solo reconocerlos.
-!!! warning "PAST CONTINUOUS"
-      - **Forma:** *I was working / I wasn't working / Was I working?*
-      - **Uso:** acción en progreso en un momento del pasado, contexto de una historia, acción interrumpida por otra.
-      - **Marcadores:** while, when, at that moment.
-      - **Consejo EOI:** muy útil en el monólogo narrativo del examen oral para dar contexto: *I was walking home when it started raining* — combina de forma natural con Past Simple.
-!!! warning "PAST PERFECT"
-      - **Forma:** *I had worked / I hadn't worked / Had I worked?*
-      - **Uso:** acción anterior a otro momento del pasado — el "pasado del pasado".
-      - **Marcadores:** already, just, before, after, by the time, when.
-      - **Error típico:** usar Past Simple para las dos acciones cuando el orden importa (*When I arrived, the film started* es ambiguo; *When I arrived, the film had already started* deja claro que empezó antes).
-      - **Consejo EOI:** en B2 y C1 es casi obligatorio para dar credibilidad a una narración compleja o para explicar causas ("no fui a la fiesta porque había perdido la invitación").
-!!! warning "PAST PERFECT CONTINUOUS"
-      - **Forma:** *I had been working / I hadn't been working / Had I been working?*
-      - **Uso:** acción en progreso antes de otro momento del pasado, con énfasis en duración.
-      - **Marcadores:** for, since, before, when.
-      - **Ejemplo:** *She was tired because she had been studying all night.*
-!!! warning "Used to / Would para hábitos pasados"
-      - **Forma:** *I used to play football / I didn't use to play football.* *Would* solo para acciones repetidas, no para estados (*I would live in Madrid* ❌ → *I used to live in Madrid* ✅).
-      - **Uso:** hábitos o estados en el pasado que ya no son ciertos.
-      - **Consejo EOI:** en la mediación y en el monólogo, "used to" da naturalidad al hablar de la infancia o de cambios personales, y es un recurso muy valorado frente al simple Past Simple repetido.
+### 📱 Aplicaciones
 
-**FUTURO**
+| # | App | Enfoque principal | Nivel ideal | Precio |
+|---|-----|-------------------|-------------|--------|
+| 1 | **Duolingo** | Vocabulario · Gramática · Gamificación | A2 → B1 | Gratis (con anuncios opcionales) |
+| 2 | **Anki** | Vocabulario · Tarjetas con repetición espaciada | Todos los niveles | Gratis (PC/Android/AnkiWeb; solo la app de iOS tiene coste único) |
+| 3 | **HelloTalk** | Intercambio lingüístico · Chat con nativos | A2 → B2 | Gratis para el intercambio básico |
+| 4 | **Cake** | Expresiones · Vídeos cortos · Shadowing | A2 → B1 | Gratis |
+| 5 | **BBC Learning English** | Comprensión · Noticias · Listening | A2 → B2 | Gratis |
+| 6 | **Quizlet** | Vocabulario · Tarjetas · Tests | Todos los niveles | Gratis (tarjetas ilimitadas; el modo "Learn" tiene rondas diarias limitadas) |
+| 7 | **Drops** | Vocabulario visual por temas | A2 → B1 | Gratis (5 minutos cada 10 horas) |
+| 8 | **British Council – LearnEnglish** | Gramática · Vocabulario · Podcasts | A2 → C1 | Gratis |
+| 9 | **VOA Learning English** | Noticias · Listening · Vocabulario | A2 → B2 | Gratis |
+| 10 | **Google Translate** | Traducción y consulta rápida de palabras/frases | Todos los niveles | Gratis |
 
-![Futuro y condicionales](../assets/img/eoi/tiempos_futuro.png)
+### 🎯 Tests de Nivel
 
-| Forma | Cuándo usarla | Ejemplo |
+| Recurso | Descripción |
+|---|---|
+| [EF SET](https://www.efset.org/quick-check/){target="_blank"} | Test completo de Reading y Listening en unos 15 min, sin registro, con certificado gratuito descargable |
+| [British Council](https://learnenglish.britishcouncil.org/english-levels/online-english-level-test){target="_blank"} | 50 preguntas de gramática y vocabulario, sin registro, resultado inmediato con tu nivel CEFR |
+| [Cambridge English](https://www.cambridgeenglish.org/test-your-english/){target="_blank"} | Test oficial de Cambridge para saber qué examen te conviene, sin registro, resultado en unos 10 min |
+| [Preply (test de nivel)](https://preply.com/en/language-tests/english){target="_blank"} | 36 preguntas, sin registro, resultado inmediato con tu nivel CEFR en unos 5 min |
+| [Test-English](https://test-english.com/level-test/){target="_blank"} | 60 preguntas de gramática sin límite de tiempo, sin registro, ves las respuestas al terminar |
+| [Exam English](https://www.examenglish.com/leveltest/){target="_blank"} | Tests separados por habilidad (gramática, vocabulario, reading), sin registro, corrección inmediata |
+| [Engxam](https://engxam.com/english-level-test/){target="_blank"} | 25 preguntas en unos 5 min, sin registro, resultado en escala CEFR con gráfico visual |
+| [Strommeninc](https://strommeninc.com/language-tests/english-level-test/){target="_blank"} | Sin registro, resultado inmediato con nivel CEFR en unos 5 min, opción de certificado gratuito |
+| [Oxford Online English](https://www.oxfordonlineenglish.com/english-level-test){target="_blank"} | Tests gratis separados de reading, listening, gramática y vocabulario, sin coste |
+| [Kaplan International](https://www.kaplaninternational.com/free-english-test-online){target="_blank"} | Test de nivel gratis (pide nombre y email para enviarte el resultado, pero no hay que pagar nada) |
+
+### 🔊 Podcasts
+
+| Recurso | Descripción | Nivel |
 |---|---|---|
-| **Will** | Decisión espontánea, predicción sin evidencia clara, promesa, ofrecimiento | *I'll help you with that.* |
-| **Going to** | Intención ya decidida, predicción con evidencia visible | *Look at those clouds, it's going to rain.* |
-| **Present Continuous** | Plan futuro ya confirmado, con fecha o cita concreta | *I'm meeting the dentist on Friday.* |
-| **Future Continuous** | Acción en progreso en un momento futuro concreto|*I will be flying to London this time tomorrow*|
-| **Future Perfect** | Acción completada antes de un momento futuro. Muy útil en C1 para hablar de objetivos y proyecciones|*By next June, I will have finished my degree*|
+| [BBC Learning English](https://www.bbc.co.uk/learningenglish){target="_blank"} | Programas variados: noticias, pronunciación, gramática y cultura | A2–C1 |
+| [6 Minute English](https://www.bbc.co.uk/learningenglish/features/6-minute-english){target="_blank"} | Episodios cortos de la BBC sobre temas de actualidad | B1–B2 |
+| [The English We Speak](https://www.bbc.co.uk/learningenglish/features/the-english-we-speak){target="_blank"} | Expresiones y frases coloquiales reales en episodios de 3 minutos | B1–B2 |
+| [All Ears English](https://www.allearsenglish.com){target="_blank"} | Conversaciones naturales entre nativas enfocadas en inglés americano real | B1–B2 |
+| [Inglés desde cero](https://www.inglesdesde0.net){target="_blank"} | Podcast en español que explica el inglés desde la base, ideal para principiantes | A1–A2 |
+| [Luke's English Podcast](https://teacherluke.co.uk){target="_blank"} | Presentado por un profesor inglés, episodios largos y entretenidos gratis (solo algún contenido extra es de pago) | B2–C1 |
+| [Espresso English](https://www.espressoenglish.net){target="_blank"} | Podcast gratis con lecciones breves de gramática, vocabulario y expresiones (los cursos de pago son un producto aparte) | A2–B2 |
+| [Culips ESL Podcast](https://esl.culips.com){target="_blank"} | Episodios gratis en cualquier app de podcast; las guías de estudio y clases en directo son de pago | B1–B2 |
+| [English Learning for Curious Minds](https://www.leonardoenglish.com){target="_blank"} | Historias y curiosidades narradas en inglés claro; nuevo episodio gratis cada dos semanas | B2–C1 |
+| [Better at English](https://betteratenglish.com){target="_blank"} | Conversaciones naturales entre nativos pensadas específicamente para estudiantes de inglés | B2–C1 |
 
-### Estructuras avanzadas
+### 📺 Youtube
 
-![Estructuras avanzadas C1](../assets/img/eoi/tiempos_avanzados.png)
-
-!!! tip "Voz pasiva"
-    - **Forma:** *object + be + past participle (+ by + agent)*: *The report was written by the committee.*
-    - **Uso en B1/B2:** cuando el agente no importa o no se conoce: *My car was stolen last night.*
-    - **Uso avanzado en C1:** con verbos como *believe, say, think, report* para dar objetividad y registro formal: *It is believed that the economy will improve* / *The economy is believed to improve.*
-    - **Error típico:** usar la pasiva de forma innecesaria y forzada cuando la activa es más natural; en C1 se penaliza tanto el defecto como el exceso.
-
-!!! tip "Reported speech (estilo indirecto)"
-    - **Regla general:** los tiempos "retroceden" un paso (present → past, past → past perfect, will → would), y cambian pronombres y marcadores temporales (today → that day, tomorrow → the next day).
-    - **Ejemplo:** *"I am tired," she said* → *She said she was tired.*
-    - **Con preguntas:** se pierde la inversión y el signo de interrogación: *"Where do you live?"* → *He asked where I lived.*
-    - **Error típico:** mantener la inversión en preguntas indirectas (*He asked where did I live* ❌ → *He asked where I lived* ✅).
-    - **Consejo EOI:** imprescindible en la mediación, donde constantemente hay que transmitir lo que "alguien dijo" o "el texto explica".
-
-!!! tip "Condicionales"
-      | Tipo | Estructura | Uso | Ejemplo |
-      |---|---|---|---|
-      | **Zero** | If + present, present | Verdades generales, ciencia | If you heat water to 100°C, it boils. |
-      | **First** | If + present, will + infinitivo | Situación futura real y posible | If it rains, I'll stay home. |
-      | **Second** | If + past simple, would + infinitivo | Situación hipotética, poco probable o imaginaria en presente/futuro | If I won the lottery, I would travel the world. |
-      | **Third** | If + past perfect, would have + participio | Situación hipotética en el pasado, ya no se puede cambiar | If I had studied more, I would have passed. |
-      | **Mixed** | If + past perfect, would + infinitivo (o viceversa) | Consecuencia presente de una condición pasada | If I had taken that job, I would be rich now. |
-
-      **Error típico y muy frecuente:** poner "would" dentro de la cláusula con "if" (*If I would have more time* ❌ → *If I had more time* ✅). Es uno de los errores que más penaliza en B2 y C1 por lo sistemático que suele ser.
-
-      **Consejo EOI:** el condicional mixto es un recurso que distingue claramente a un C1 de un B2; conviene incluir al menos un ejemplo bien construido en el ensayo o en el monólogo cuando el tema lo permita (arrepentimientos, decisiones pasadas con consecuencias actuales).
-
-!!! tip "Verbos modales de probabilidad y deducción"
-      | Modal + have + participio | Grado de certeza | Ejemplo |
-      |---|---|---|
-      | **must have** | Casi seguro (deducción lógica positiva) | She must have left already, her coat isn't here. |
-      | **can't have** | Casi seguro que no | He can't have finished, it's only been five minutes. |
-      | **might/could have** | Posible, no seguro | They might have missed the train. |
-      | **should have** | No ocurrió, pero se esperaba/recomendaba | You should have called me earlier. |
-
-      **Consejo EOI:** este bloque es un clásico en las tareas de mediación e interacción de C1, donde hay que especular sobre información incompleta.
-
-!!! tip "Cláusulas de relativo reducidas"
-    - *The man who is standing by the door* → *The man standing by the door.*
-    - *The book which was written in 1990* → *The book written in 1990.*
-    - **Uso:** dar fluidez y evitar la repetición constante de pronombres relativos en textos más largos.
-
-!!! tip "Inversión enfática y estructuras de registro formal"
-    - *Not only did she finish the project, but she also presented it early.*
-    - *Never have I seen such a beautiful sunset.*
-    - *Rarely do we get the chance to travel like this.*
-    - *Had I known, I would have called you.* (inversión en el tercer condicional, alternativa a "If I had known...")
-
-    **Consejo EOI:** usar una sola de estas estructuras, bien construida, en un ensayo o en el monólogo de C1 suma más que varias frases simples correctas, porque demuestra un control del idioma que va más allá de lo funcional.
-
-!!! tip "Qué tiempo dominar de forma activa, por nivel"
-      | Bloque | B1 (activo) | B2 (activo) | C1 (activo) |
-      |---|---|---|---|
-      | Presente | Simple, Continuous, Perfect | + Perfect Continuous con matices | Dominio total, incluyendo matices de registro |
-      | Pasado | Simple, Continuous | + Perfect, Perfect Continuous, used to | Dominio total + narrativa compleja |
-      | Futuro | Will, Going to | + Present Continuous, Future Continuous | + Future Perfect con matices de proyección |
-      | Condicionales | 0 y 1 | + 2 y 3 | + Mixed, inversión como alternativa |
-      | Pasiva | Reconocimiento | Producción básica | Producción con verbos de opinión (is believed to...) |
-      | Reported speech | Reconocimiento | Producción de afirmaciones y preguntas | Producción fluida, incluso con verbos introductorios variados (claim, admit, deny) |
-      | Modales de deducción | No exigido | Básico (must/might) | Dominio completo, incluidas formas con "have" |
+| Canal | Descripción |
+|---|---|
+| [BBC Learning English](https://www.youtube.com/@bbclearningenglish){target="_blank"} | Vídeo nuevo cada día: gramática, vocabulario, pronunciación y noticias actuales. Subtítulos y transcripciones |
+| [EnglishClass101](https://www.youtube.com/@EnglishClass101){target="_blank"} | Cientos de vídeos estructurados por nivel más TV en vivo 24/7 en YouTube Live |
+| [Speak English With Vanessa](https://www.youtube.com/@SpeakEnglishWithVanessa){target="_blank"} | Profesora con más de 10 años de experiencia, publica cada viernes. Enfocada en hablar con naturalidad, confianza y fluidez |
+| [VOA Learning English](https://www.youtube.com/@VOALearningEnglish){target="_blank"} | Canal respaldado por el gobierno de EE.UU. con noticias en inglés simplificado, subtítulos y curso gratuito de 52 semanas |
+| [Rachel's English](https://www.youtube.com/@rachelsenglish){target="_blank"} | Especializada en pronunciación americana: entonación, fonética y cómo sonar natural |
+| [Easy English](https://www.youtube.com/@EasyEnglishTeam){target="_blank"} | Conversaciones reales grabadas en la calle. Perfecto para acostumbrarse al inglés hablado de verdad |
+| [English with Jennifer](https://www.youtube.com/@JenniferESL){target="_blank"} | Base sólida: gramática, conversación, verbos frasales y cláusulas, con invitados expertos |
+| [Speak English With Mr. Duncan](https://www.youtube.com/@DuncaninChina){target="_blank"} | Profesor británico que emite en directo tres días por semana. Clases sobre slang, noticias, cultura y más |
+| [Business English Pod](https://www.youtube.com/@businessenglishpod){target="_blank"} | Para inglés profesional: reuniones, presentaciones, negociaciones, finanzas y vocabulario corporativo |
+| [Amigos Ingleses](https://www.youtube.com/@AmigosIngleses){target="_blank"} | Canal de una pareja inglés-española, vídeos de alta calidad explicados en español |

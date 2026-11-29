@@ -245,3 +245,15 @@ Tablas con imágenes (B1 | B2): ancho completo, dos columnas iguales
 .md-typeset table:has(img) th { text-align: center; }
 .md-typeset table:has(img) td { vertical-align: top; padding: .4em; }
 .md-typeset table:has(img) img { width: 100%; height: auto; }
+
+
+/*--------------------------------------------------------------------------------------------------------------------
+Filas separadoras en tablas: solo la 1.ª celda tiene contenido (LUGARES, COSAS...) → fondo gris muy suave
+--------------------------------------------------------------------------------------------------------------------*/
+.md-typeset table:not([class]) tbody tr:has(> td:first-child:not(:empty)):not(:has(> td:not(:first-child):not(:empty))) td {
+  background: #f3f4f7;
+  border-top: 1px solid #e3e6ee;
+}
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) tbody tr:has(> td:first-child:not(:empty)):not(:has(> td:not(:first-child):not(:empty))) td {
+  background: rgba(255,255,255,.06);
+}

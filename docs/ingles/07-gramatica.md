@@ -36,7 +36,7 @@ Los verbos modales no son tiempos verbales, modifican el significado del verbo p
 | **might** | I **might go** to the party, I'm not sure. _(Puede que vaya a la fiesta, no estoy seguro.)_<br>She **might not** come today. _(Puede que no venga hoy.)_<br>Take an umbrella — it **might rain**. _(Lleva paraguas, puede que llueva.)_ | **Posibilidad remota** — puede que / quizás.<br> Posibilidad menor o más incierta que **may**. Expresa algo que **quizás** ocurra pero no es muy probable. |
 | **would** | I **would like** a coffee, please. _(Me gustaría un café, por favor.)_<br>**Would** you **mind** closing the door? _(¿Le importaría cerrar la puerta?)_<br>When I was a child, we **would visit** my grandparents every summer. _(Cuando era niño, visitábamos a mis abuelos cada verano.)_ | **Condicional / petición muy educada / hábito pasado** — gustaría / haría.<br> Forma condicional (**me gustaría, haría**) y peticiones muy corteses. También sirve para hablar de hábitos pasados. |
 
-??? tip "Identificar si lo que quieres expresar es una habilidad, una posibilidad, un consejo o una obligación."
+??? bug "Identificar si lo que quieres expresar es una habilidad, una posibilidad, un consejo o una obligación."
     **Habilidades**: can /could (presente/pasado)
 
     **Obligación**: must (debo / tengo que sí o sí); have to (Tienes que)
@@ -47,7 +47,7 @@ Los verbos modales no son tiempos verbales, modifican el significado del verbo p
 
     **Condicional**: would (peticiones educadas)
 
-??? tip "Especulación (no estás 100% seguro de algo que pasó)"
+??? bug "Especulación (no estás 100% seguro de algo que pasó)"
     Usas **`modal + have + participio`** (la estructura es siempre igual, solo cambia el modal según tu nivel de certeza.):
 
     - **must have** → estás bastante seguro (deducción lógica fuerte)
@@ -121,7 +121,7 @@ Las oraciones condicionales expresan una condición y su consecuencia, y se divi
 | **Third Conditional** | If + Past Perfect, ... would have + participio | **Situaciones hipotéticas en el pasado; arrepentimientos o hechos ya imposibles de cambiar.**</br> _If she **had studied** harder, she **would have passed**._ </br> _If we **had taken** a taxi, we **wouldn't have missed** the train._ |
 | **Mixed Conditional** | If + Past Perfect, ... would + infinitivo <br>If + Past Simple, ... would have + participio | **Condición no cumplida en el pasado con consecuencia en el presente.**</br> _If I **had won** the lottery yesterday, I **would be** rich today._ <br>If I weren't so shy, I would have spoken to her at the party yesterday. |
 
-??? warning "Usos avanzados (B2/C1)"
+??? tip "Usos avanzados (B2/C1)"
     - **Unless alternativa a "if not"**: se usa sobre todo en el primer condicional. Detrás de unless el verbo va en afirmativo.
     > If it doesn't rain, we'll go. → **Unless** it rains, we'll go.
     - **As long as / provided that / providing**: introducen una condición estricta, equivalente a "siempre y cuando" o "con la condición de que"; muy usados en registro formal.
@@ -197,7 +197,7 @@ Ya no se usa la estructura de pregunta (auxiliar + sujeto). Se usa la estructura
 - **Preguntas con Wh- (se mantiene la partícula Wh-):**
 > Directo: _"Where do you live?"_ ➞Indirecto: _She asked me **where** I **lived**._
 
-??? warning "Usos avanzados (B2/C1)"
+??? tip "Usos avanzados (B2/C1)"
     - Para dar **órdenes negativas** en estilo indirecto, la estructura fija es `told/warned + persona + NOT TO + verbo en infinitivo`, colocando el not siempre delante del to.
     > "Don't touch the screen," the teacher said → The teacher told us not to touch the screen.
 
@@ -208,7 +208,7 @@ Ya no se usa la estructura de pregunta (auxiliar + sujeto). Se usa la estructura
 
 La voz pasiva en inglés se usa para dar protagonismo a quien o qué recibe la acción, en lugar de quien la realiza. Su estructura básica es:
 
-??? tip "Objeto + Verbo TO BE (conjugado) + Past Participle (3ª columna / -ed) (+) (by + agente)"
+??? bug "Objeto + Verbo TO BE (conjugado) + Past Participle (3ª columna / -ed) (+) (by + agente)"
 
 | Tiempo verbal | Voz activa | Voz pasiva |
 | --- | --- | --- |
@@ -225,7 +225,7 @@ Solo se añade `by + persona` al final si es estrictamente necesario o important
 - _The book was written **by Cervantes**._ (Importante).
 - _The thief was arrested._ (No hace falta poner _by the police_, se sobreentiende).
 
-??? tip "Pasivas impersonales [ It + Pasiva + THAT + frase ] / Se ... Sirven para dar opiniones generales u oficiales de manera formal."
+??? bug "Pasivas impersonales [ It + Pasiva + THAT + frase ] / Se ... Sirven para dar opiniones generales u oficiales de manera formal."
     - **It is said that** coffee is good for health. (Se dice que el café es bueno para la salud).
     - **It is believed that** the criminal escaped. (Se cree que el criminal escapó).
     - **It is expected that** prices will rise. (Se espera que los precios suban).
@@ -272,7 +272,7 @@ Es muy importante conocer estas diferencias de registro porque puedes ofender o 
 
 
 
-??? warning "Usos avanzados (B2/C1)"
+??? tip "Usos avanzados (B2/C1)"
     - Para dar **énfasis en registro formal**, se usa la **inversión** tras adverbios negativos o restrictivos (_not only, rarely, never, under no circumstances_), invirtiendo sujeto y auxiliar.
     > "I have never seen such a mess" → **Never have I seen** such a mess.
     - En estilo formal escrito se evita el uso de **phrasal verbs** y **frases sueltas (fragmentos)**, prefiriendo estructuras de **nominalización** (convertir el verbo en sustantivo) para dar un tono más académico.
@@ -314,7 +314,7 @@ Usamos los **comparativos** para comparar **dos** cosas o para hablar de un camb
     | much / many | **more** | **the most** |
     | far | **further / farther** | **the furthest / the farthest** |
 
-??? tip consejos "1. Comparar dos cosas: comparative + than"
+??? bug consejos "1. Comparar dos cosas: comparative + than"
 
     - *She is two years **older than** me.*
     - *New York is much **bigger than** Boston.*
@@ -322,20 +322,20 @@ Usamos los **comparativos** para comparar **dos** cosas o para hablar de un camb
 
     Para matizar la diferencia, pon delante **much / far / a lot** (mucho) o **a bit / slightly** (un poco): *This car is **much more expensive**.*
 
-??? tip consejos "2. Hablar de un cambio: comparative + and + comparative"
+??? bug consejos "2. Hablar de un cambio: comparative + and + comparative"
 
     - *The balloon got **bigger and bigger**.*
     - *Everything is getting **more and more expensive**.*
     - *Grandfather is looking **older and older**.*
 
-??? tip consejos "3. Una cosa depende de otra: the + comparative, the + comparative"
+??? bug consejos "3. Una cosa depende de otra: the + comparative, the + comparative"
 
     - *The faster you drive, the more dangerous it is.* (= cuanto más rápido conduces, más peligroso es)
     - *The higher they climbed, the colder it got.*
 
     Es el **doble comparativo** que tienes en el Warm-up: una estructura que luce mucho en el writing de B2.
 
-??? tip consejos "4. Destacar uno entre un grupo: the + superlative"
+??? bug consejos "4. Destacar uno entre un grupo: the + superlative"
 
     - *It was **the happiest** day of my life.*
     - *That's **the best** film I have seen this year.*
@@ -425,26 +425,25 @@ Los *demonstratives* indican la **distancia** (física o temporal) entre el habl
 | these | díz | estos/as | Cerca (plural); *countable* plural | **These** results are very promising. |
 | those | dóuz | esos/as, aquellos/as | Lejos (plural); *countable* plural | **Those** problems have now been resolved. |
 
-**Usos avanzados (B2/C1)**
+??? tip "Usos avanzados (B2/C1)"
 
-- **Referencia anafórica** (*backward reference*): *this/these* retoman algo mencionado antes.
-  > The company announced major layoffs. **This decision** sparked widespread protests.
+    - **Referencia anafórica** (*backward reference*): *this/these* retoman algo mencionado antes.
+      > The company announced major layoffs. **This decision** sparked widespread protests.
 
-- **Referencia catafórica** (*forward reference*): anticipan algo que se va a decir.
-  > **This** is what the data shows: prices have risen by 12%.
+    - **Referencia catafórica** (*forward reference*): anticipan algo que se va a decir.
+      > **This** is what the data shows: prices have risen by 12%.
 
-- **Contraste temporal**: *this* (ahora) frente a *that* (entonces).
-  > **This** government is more transparent than **that** of the previous decade.
+    - **Contraste temporal**: *this* (ahora) frente a *that* (entonces).
+      > **This** government is more transparent than **that** of the previous decade.
 
-- **Distancia emocional**: *that* para distanciarse de algo negativo.
-  > **That** was a terrible mistake.
+    - **Distancia emocional**: *that* para distanciarse de algo negativo.
+      > **That** was a terrible mistake.
 
-- **Uso pronominal** (sin *noun*): actúan solos como pronombres.
-  > **This** is exactly what I meant. / **Those** were difficult times.
+    - **Uso pronominal** (sin *noun*): actúan solos como pronombres.
+      > **This** is exactly what I meant. / **Those** were difficult times.
 
-- ⚠️ **Uso en writing académico/formal (muy valorado en EOI):** Usar *this + noun* (en lugar de solo *this*) hace el texto más preciso y cohesivo:
-  > ~~*This is a big problem.*~~ → ✅ *This **situation** represents a significant challenge.*
- 
+    - ⚠️ **Uso en writing académico/formal (muy valorado en EOI):** Usar *this + noun* (en lugar de solo *this*) hace el texto más preciso y cohesivo:
+      > ~~*This is a big problem.*~~ → ✅ *This **situation** represents a significant challenge.*
 
 ### Indefinidos
 <hr style="height: 2px; background-color: #3aa; margin-top: -20px;" >
@@ -472,37 +471,37 @@ Los *indefinite pronouns* se refieren a **personas, cosas o lugares de forma no 
 | nowhere | NÓU-uer | en ningún lugar | Afirmativo en forma, negativo en significado | The suspect was **nowhere** to be found. |
 | everywhere | É-vri-uer | en todas partes | Afirmativo | The news spread **everywhere** within hours. |
 
-**Usos avanzados (B2/C1)**
- 
-- **Oración afirmativa**: se usa *some-*.
-  > **Someone** called you. / I need **something** to drink.
+??? tip "Usos avanzados (B2/C1)"
 
-- **Oración negativa**: se usa *any-*.
-  > I don't know **anyone** here. / There isn't **anything** left.
+    - **Oración afirmativa**: se usa *some-*.
+      > **Someone** called you. / I need **something** to drink.
 
-- **Pregunta neutral**: se usa *any-*.
-  > Is there **anybody** home? / Have you seen it **anywhere**?
+    - **Oración negativa**: se usa *any-*.
+      > I don't know **anyone** here. / There isn't **anything** left.
 
-- **Pregunta con oferta**: se usa *some-*.
-  > Would you like **something** to eat?
+    - **Pregunta neutral**: se usa *any-*.
+      > Is there **anybody** home? / Have you seen it **anywhere**?
 
-- **Pregunta con petición**: se usa *some-*.
-  > Could you lend me **something** to read?
+    - **Pregunta con oferta**: se usa *some-*.
+      > Would you like **something** to eat?
 
-- **Oración condicional**: se usa *any-*.
-  > If **anything** goes wrong, call me.
+    - **Pregunta con petición**: se usa *some-*.
+      > Could you lend me **something** to read?
 
-- **Every-**: expresa totalidad (todos, todo, en todas partes).
-  > **Everything** is ready for the meeting.
+    - **Oración condicional**: se usa *any-*.
+      > If **anything** goes wrong, call me.
 
-- **No-**: expresa negación total (nadie, nada, en ningún lugar).
-  > **Nothing** could stop her.
+    - **Every-**: expresa totalidad (todos, todo, en todas partes).
+      > **Everything** is ready for the meeting.
 
-- **Concordancia verbal**: *everyone, everybody, everything, someone, nobody*, etc. van siempre con el verbo en **tercera persona del singular**.
-  > *Everyone **is** ready. / Nobody **has** complained.*
+    - **No-**: expresa negación total (nadie, nada, en ningún lugar).
+      > **Nothing** could stop her.
 
-- **Truco B2/C1**: en el *writing* formal, prefiere *no one* sobre *nobody*, y *someone* sobre *somebody*, por ser ligeramente más formales y apropiados en textos académicos o de opinión.
-  > **No one** disputed the results. (más formal que *nobody*)
+    - **Concordancia verbal**: *everyone, everybody, everything, someone, nobody*, etc. van siempre con el verbo en **tercera persona del singular**.
+      > *Everyone **is** ready. / Nobody **has** complained.*
+
+    - **Truco B2/C1**: en el *writing* formal, prefiere *no one* sobre *nobody*, y *someone* sobre *somebody*, por ser ligeramente más formales y apropiados en textos académicos o de opinión.
+      > **No one** disputed the results. (más formal que *nobody*)
 
 ### Relativos
 <hr style="height: 2px; background-color: #3aa; margin-top: -20px;" >
@@ -519,19 +518,19 @@ Los **pronombres relativos** son palabras que introducen una cláusula relativa 
 | when | uén | cuando | Se refiere a momentos en el tiempo | I remember the day **when** we first met. |
 | why | uái | por qué | Se refiere a razones (normalmente tras *the reason*) | That's the reason **why** she left. |
 
-**Usos avanzados (B2/C1)**
+??? tip "Usos avanzados (B2/C1)"
 
-- **Cláusulas especificativas** (*defining clauses*): no llevan coma y son esenciales para identificar al sustantivo.
-  > The car **that** I bought last year broke down.
+    - **Cláusulas especificativas** (*defining clauses*): no llevan coma y son esenciales para identificar al sustantivo.
+      > The car **that** I bought last year broke down.
 
-- **Cláusulas explicativas** (*non-defining clauses*): llevan comas y añaden información extra que se podría omitir; no admiten *that*.
-  > My brother, **who** lives in Canada, is visiting next week.
+    - **Cláusulas explicativas** (*non-defining clauses*): llevan comas y añaden información extra que se podría omitir; no admiten *that*.
+      > My brother, **who** lives in Canada, is visiting next week.
 
-- **Omisión del pronombre relativo**: en cláusulas especificativas, si el pronombre es objeto, puede omitirse.
-  > The film (**that**) we watched last night was fantastic.
+    - **Omisión del pronombre relativo**: en cláusulas especificativas, si el pronombre es objeto, puede omitirse.
+      > The film (**that**) we watched last night was fantastic.
 
-- **Which referido a toda la oración anterior**: en registro formal, *which* puede retomar la idea completa de la cláusula previa, no solo un sustantivo.
-  > She apologised, **which** surprised everyone.
+    - **Which referido a toda la oración anterior**: en registro formal, *which* puede retomar la idea completa de la cláusula previa, no solo un sustantivo.
+      > She apologised, **which** surprised everyone.
 
 ### Interrogativos
 <hr style="height: 2px; background-color: #3aa; margin-top: -20px;" >
@@ -560,31 +559,31 @@ Las *Wh- questions* preguntan por información específica. En B2/C1 debes domin
 | How likely | jáu LÁIK-li | qué tan probable | Probabilidad | **How likely** is it that prices will fall? |
 | How about | jáu e-báut | qué tal, qué te parece | Sugerencia o propuesta | How about going for a walk this evening? |
 
-**Usos avanzados (B2/C1)** (Preguntas indirectas)
+??? tip "Usos avanzados (B2/C1) · Preguntas indirectas"
 
-- **Preguntas indirectas con *wh-* word**: se usa *I wonder + wh- + sujeto + verbo*, sin invertir el orden.
-  > *Where does he live?* → I wonder **where he lives**.
+    - **Preguntas indirectas con *wh-* word**: se usa *I wonder + wh- + sujeto + verbo*, sin invertir el orden.
+      > *Where does he live?* → I wonder **where he lives**.
 
-- **Preguntas indirectas con *if/whether***: se usa *I'd like to know + if/whether + sujeto + verbo*.
-  > *Is she coming?* → I'd like to know **if she is coming**.
+    - **Preguntas indirectas con *if/whether***: se usa *I'd like to know + if/whether + sujeto + verbo*.
+      > *Is she coming?* → I'd like to know **if she is coming**.
 
-- **Preguntas indirectas con *Could you tell me***: fórmula muy común en registro formal y educado.
-  > *What time is it?* → Could you tell me **what time it is**?
+    - **Preguntas indirectas con *Could you tell me***: fórmula muy común en registro formal y educado.
+      > *What time is it?* → Could you tell me **what time it is**?
 
-- **Preguntas indirectas con *Do you know***: misma lógica, sin inversión de sujeto y auxiliar.
-  > *When does it open?* → Do you know **when it opens**?
+    - **Preguntas indirectas con *Do you know***: misma lógica, sin inversión de sujeto y auxiliar.
+      > *When does it open?* → Do you know **when it opens**?
 
-- **Error muy frecuente**: invertir sujeto y verbo dentro de la pregunta indirecta, como si fuera una pregunta directa.
-  > ~~Could you tell me where **is** the station?~~ → Could you tell me where **the station is**.
+    - **Error muy frecuente**: invertir sujeto y verbo dentro de la pregunta indirecta, como si fuera una pregunta directa.
+      > ~~Could you tell me where **is** the station?~~ → Could you tell me where **the station is**.
 
-- **What vs. Which**: se usa *what* cuando las opciones son ilimitadas o no se especifican, y *which* cuando las opciones son limitadas o conocidas.
-  > *What music do you like?* / *Which of these songs do you prefer?*
+    - **What vs. Which**: se usa *what* cuando las opciones son ilimitadas o no se especifican, y *which* cuando las opciones son limitadas o conocidas.
+      > *What music do you like?* / *Which of these songs do you prefer?*
 
-- **Why — respuesta con *because* o *to + infinitivo***: las preguntas con *why* pueden responderse dando una razón con *because* o un propósito con *to + infinitivo*.
-  > *Why are you studying English?* → *Because I need it for work.* / *To get a better job.*
+    - **Why — respuesta con *because* o *to + infinitivo***: las preguntas con *why* pueden responderse dando una razón con *because* o un propósito con *to + infinitivo*.
+      > *Why are you studying English?* → *Because I need it for work.* / *To get a better job.*
 
-- **How — no solo "cómo", sino también "en qué estado"**: *how* no siempre pregunta por el modo en que se hace algo, también se usa para preguntar por el estado o la valoración de algo.
-  > *How are you?* (¿Cómo estás?) / *How was the trip?* (¿Qué tal el viaje?)
+    - **How — no solo "cómo", sino también "en qué estado"**: *how* no siempre pregunta por el modo en que se hace algo, también se usa para preguntar por el estado o la valoración de algo.
+      > *How are you?* (¿Cómo estás?) / *How was the trip?* (¿Qué tal el viaje?)
 
 ## 11 Adverbios
 
@@ -620,31 +619,31 @@ Estas expresiones de frecuencia van normalmente **al inicio o al final** de la o
 | every now and then | É-vri náu and den | de vez en cuando (informal) | **Every now and then**, I go hiking. |
 | at times | at táims | en ocasiones (formal) | **At times**, the workload can be overwhelming. |
 
-**Usos avanzados (B2/C1)**
+??? tip "Usos avanzados (B2/C1)"
 
-- **Regla de posición clave**: con *to be*, el adverbio va **después** del verbo; con un verbo auxiliar, el adverbio va **entre** el auxiliar y el verbo principal.
-  > *She **is** always punctual.*
-  >
-  > *She has **never** been late.*
+    - **Regla de posición clave**: con *to be*, el adverbio va **después** del verbo; con un verbo auxiliar, el adverbio va **entre** el auxiliar y el verbo principal.
+      > *She **is** always punctual.*
+      >
+      > *She has **never** been late.*
 
-- **Inversión formal con adverbios negativos (*never*, *rarely*, *seldom*, *hardly*)**: en registro formal o writing, estos adverbios se colocan al principio de la frase y provocan **inversión** del sujeto y el auxiliar (como en las preguntas). Si no hay auxiliar, se añade *do/does/did*.
-  > *I have never seen such dedication.* → **Never have I seen** such dedication.
-  >
-  > *She rarely complains.* → **Rarely does she complain**.
+    - **Inversión formal con adverbios negativos (*never*, *rarely*, *seldom*, *hardly*)**: en registro formal o writing, estos adverbios se colocan al principio de la frase y provocan **inversión** del sujeto y el auxiliar (como en las preguntas). Si no hay auxiliar, se añade *do/does/did*.
+      > *I have never seen such dedication.* → **Never have I seen** such dedication.
+      >
+      > *She rarely complains.* → **Rarely does she complain**.
 
-- **Con verbos modales y perfectos, el adverbio va tras el primer auxiliar**: cuando hay más de un verbo auxiliar (modal + perfecto, por ejemplo), el adverbio de frecuencia se coloca justo después del **primer** auxiliar, no al final de toda la cadena verbal.
-  > *She will have finished.* → She **will always have finished** on time.
-  >
-  > *He could have arrived.* → He **could never have arrived** so early.
+    - **Con verbos modales y perfectos, el adverbio va tras el primer auxiliar**: cuando hay más de un verbo auxiliar (modal + perfecto, por ejemplo), el adverbio de frecuencia se coloca justo después del **primer** auxiliar, no al final de toda la cadena verbal.
+      > *She will have finished.* → She **will always have finished** on time.
+      >
+      > *He could have arrived.* → He **could never have arrived** so early.
 
-- **Adverbios que rompen la regla general (*usually*, *often*, *sometimes*) pueden ir también al principio o al final de la frase para dar énfasis**: a diferencia de *always/never*, estos admiten posición inicial o final sin sonar forzado, cambiando ligeramente el foco de la información.
-  > *We go there often.* / **Sometimes**, we go there. / We go there **sometimes**.
+    - **Adverbios que rompen la regla general (*usually*, *often*, *sometimes*) pueden ir también al principio o al final de la frase para dar énfasis**: a diferencia de *always/never*, estos admiten posición inicial o final sin sonar forzado, cambiando ligeramente el foco de la información.
+      > *We go there often.* / **Sometimes**, we go there. / We go there **sometimes**.
 
-- **Diferencia entre *already*, *still* y *yet* (muy confundidos en B2/C1)**: *already* se usa en afirmativas (sorpresa o algo antes de lo esperado) y suele ir entre auxiliar y verbo; *still* indica continuidad y va antes del verbo principal o después de *to be*; *yet* se usa en negativas e interrogativas y va al final.
-  > *She has **already** left.* / *He **still** works there.* / *Have you finished **yet**?*
+    - **Diferencia entre *already*, *still* y *yet* (muy confundidos en B2/C1)**: *already* se usa en afirmativas (sorpresa o algo antes de lo esperado) y suele ir entre auxiliar y verbo; *still* indica continuidad y va antes del verbo principal o después de *to be*; *yet* se usa en negativas e interrogativas y va al final.
+      > *She has **already** left.* / *He **still** works there.* / *Have you finished **yet**?*
 
-- **Posición especial con *enough***: a diferencia de otros adverbios, *enough* siempre va **después** del adjetivo o adverbio que modifica (nunca antes), aunque con sustantivos va delante.
-  > *He isn't old enough.* (NO ~~enough old~~) / *We don't have enough time.*
+    - **Posición especial con *enough***: a diferencia de otros adverbios, *enough* siempre va **después** del adjetivo o adverbio que modifica (nunca antes), aunque con sustantivos va delante.
+      > *He isn't old enough.* (NO ~~enough old~~) / *We don't have enough time.*
 
 ### Artículos
 
@@ -655,22 +654,22 @@ Estas expresiones de frecuencia van normalmente **al inicio o al final** de la o
 | the | de / di | el/la/los/las | Referencia específica o ya conocida por el hablante y el oyente | **The** book you gave me was excellent. |
 | Ø (artículo cero) | — | (sin artículo) | Sustantivos plurales o incontables en sentido general; nombres propios, comidas, idiomas, deportes | **Ø Dogs** are loyal animals. / She speaks **Ø French**. |
 
-**Usos avanzados (B2/C1)**
+??? tip "Usos avanzados (B2/C1)"
 
-- **A/an según el sonido, no la letra**: se elige según cómo suena la palabra, no según si empieza por vocal o consonante escrita.
-  > **an** hour (sonido vocálico) / **a** university (suena "iú-", consonante).
+    - **A/an según el sonido, no la letra**: se elige según cómo suena la palabra, no según si empieza por vocal o consonante escrita.
+      > **an** hour (sonido vocálico) / **a** university (suena "iú-", consonante).
 
-- **The con superlativos y únicos**: se usa *the* con superlativos, ordinales y elementos únicos en el contexto.
-  > **The** best solution is often **the** simplest one.
+    - **The con superlativos y únicos**: se usa *the* con superlativos, ordinales y elementos únicos en el contexto.
+      > **The** best solution is often **the** simplest one.
 
-- **Artículo cero con nombres de comidas y transporte**: en expresiones fijas como *by car*, *have breakfast*, *at school*, no se usa artículo aunque en español sí lo llevemos.
-  > We usually have **Ø breakfast** at 7. / He goes to work **by Ø car**.
+    - **Artículo cero con nombres de comidas y transporte**: en expresiones fijas como *by car*, *have breakfast*, *at school*, no se usa artículo aunque en español sí lo llevemos.
+      > We usually have **Ø breakfast** at 7. / He goes to work **by Ø car**.
 
-- **The con nombres geográficos específicos**: ríos, cadenas montañosas, océanos y países en plural llevan *the*, pero continentes, países singulares y ciudades normalmente no.
-  > **The** Amazon flows through **Ø Brazil**, near **the** Andes.
+    - **The con nombres geográficos específicos**: ríos, cadenas montañosas, océanos y países en plural llevan *the*, pero continentes, países singulares y ciudades normalmente no.
+      > **The** Amazon flows through **Ø Brazil**, near **the** Andes.
 
-- **Diferencia de significado según el artículo**: cambiar el artículo puede cambiar el sentido de la oración (genérico vs. específico).
-  > **Ø Life** is unpredictable. (la vida en general) vs. **The life** he led was full of adventure. (una vida concreta)
+    - **Diferencia de significado según el artículo**: cambiar el artículo puede cambiar el sentido de la oración (genérico vs. específico).
+      > **Ø Life** is unpredictable. (la vida en general) vs. **The life** he led was full of adventure. (una vida concreta)
 
 ## 12 Preposiciones
 Palabra que indica la relación entre dos elementos de la oración: puede expresar lugar, tiempo, movimiento, causa, etc. Siempre va seguida de un sustantivo, pronombre o gerundio.
@@ -799,7 +798,7 @@ Se usa para decir que dos cosas cambian juntas, a la vez — **cuanto más** pas
 > - The more you work, ... (cuanto más trabajas)
 
 ### Causativa (H/G-OP)
-??? tip "Estructura: have/get + objeto + participio"
+??? bug "Estructura: have/get + objeto + participio"
     - **have** = más neutro/formal → I had my car repaired.
     - **get** = más informal/coloquial → I got my car repaired.
 
@@ -814,7 +813,7 @@ Se usa para decir que dos cosas cambian juntas, a la vez — **cuanto más** pas
 > - I had my car repaired. (alguien lo reparó POR MÍ)
 
 ### Cleft sentences (WSVB)
-??? tip "Estructura: What + (sujeto) + verbo + is/was + lo que quieres destacar"
+??? bug "Estructura: What + (sujeto) + verbo + is/was + lo que quieres destacar"
 
 **(oraciones enfáticas con "what")** - es como decir "**lo que realmente...**" en español
 Sirven para dar énfasis a una parte concreta de la frase, poniéndola al principio con "What...".

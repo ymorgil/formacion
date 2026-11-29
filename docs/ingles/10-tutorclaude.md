@@ -113,3 +113,130 @@ El lío entre "hay/había" y "allí", esta confusión es súper común porque en
 "There was a time when I didn't have a job, and it was a blessing in disguise because it made me take action. Hardly had I thought about it when I decided to take a course on how to teach. This course, which I had avoided for years, ended up being my future career.
 
     When I finished the course, I started looking for jobs as a teacher. After six months, I got a job at an academy, teaching computing to a class of 20 students. Currently, I work as a civil servant in education, and I teach a group of teenagers. I wish I had started much earlier. I like my job, and I like bringing up new issues in the classroom. I also enjoy seeing my students carry out their homework and learn new things."
+
+## Dudas
+
+### is over
+"is over" (o "to be over") funciona la mayoría de las veces como un frase adjetiva o un adverbio de estado. No te líes con las etiquetas gramaticales; lo importante es su significado real: "haber terminado" o "haber acabado".
+
+Asocia "is over" con la mítica frase de los videojuegos clásicos: "GAME OVER" (Fin de la partida).
+
+- The movie is over. Let's go home. (La película ha terminado. Vamos a casa.)
+- Don't worry, the storm is over now. (No te preocupes, la tormenta ya ha acabado.)
+- I'm sad because the holidays are over. (Estoy triste porque las vacaciones se han terminado.)
+
+### FLAT FLOOR
+La diferencia principal es que flat es el lugar donde vives (la vivienda), mientras que floor es la superficie física que pisas (el suelo) o el nivel de un edificio (la planta).
+
+- My flat is small but very cozy. (Mi piso es pequeño pero muy acogedor).
+- My office is on the second floor. (Mi oficina está en la segunda planta / en el segundo piso).
+
+### GO COME TO
+"to" funciona aquí como una preposición de movimiento o dirección. No es que el verbo go o come obligatoriamente "lleven" un to, sino que lo necesitan siempre que vayas a mencionar el destino hacia el que te diriges o te acercas.
+
+I want to go to London next summer. (Quiero ir a Londres el próximo verano).
+Can you come to the office tomorrow? (¿Puedes venir a la oficina mañana?).
+
+Hay tres palabras supercomunes con las que NUNCA se pone to porque la propia palabra ya incluye la idea de dirección. Esto es carne de examen para el B2 (especialmente en la parte de Writing y Speaking):
+
+- **HOME**: Se dice go home o come home (nunca go to home).
+- **ABROAD** (al extranjero): Se dice go abroad (nunca go to abroad).
+- **DOWNTOWN** (al centro de la ciudad): Se dice go downtown.
+
+> Con actividades deportivas o de ocio, se usa "go + verbo-ing", no "go to + verbo".
+
+### EVEN
+"Even" actúa como un adverbio de intensidad. Se utiliza para añadir énfasis o para expresar que algo es sorprendente, inesperado o extremo. En español lo solemos traducir como "incluso", "hasta" o "ni siquiera" (cuando va en negativa con not).
+
+- She speaks four languages, and she is even learning Chinese now. (Habla cuatro idiomas, e incluso está aprendiendo chino ahora — sorprendente).
+- He didn't even say goodbye before leaving. (Ni siquiera se despidió antes de irse — extremo/negativo).
+- The exam was so difficult that even the best student failed. (El examen fue tan difícil que hasta el mejor estudiante suspendió).
+
+**Los "Combos" de Even esenciales para B2**
+
+- Even if... (Incluso si... / Aunque...): I will go even if it rains.
+- Even though... (Aunque... - con mucha fuerza): Even though she was tired, she finished the report.
+
+### Too vs. Too Much vs. Too Many
+
+1. Usamos **too** a secas cuando va antes de una característica (adjetivo) o de la forma en que se hace algo (adverbio). Significa que algo supera el límite de lo aceptable.
+    - Ejemplo 1: This B2 exam is too difficult for now. (Este examen de B2 es demasiado difícil por ahora).
+    - Ejemplo 2: You are speaking too fast; I can't understand you. (Estás hablando demasiado rápido; no puedo entenderte).
+2. Usamos **too much** cuando hablamos de una cantidad excesiva de algo que no se puede contar en unidades (dinero, tiempo, agua, información, azúcar).
+    - Ejemplo 1: I have too much homework today. (Tengo demasiada tarea hoy - homework es incontable en inglés).
+    - Ejemplo 2: There is too much traffic in London. (Hay demasiado tráfico en Londres).
+3. Usamos **too many** cuando hablamos de una cantidad excesiva de cosas o personas que sí se pueden contar una por una (libros, coches, errores, personas).
+    - Ejemplo 1: There are too many new words to learn. (Hay demasiadas palabras nuevas que aprender).
+    - Ejemplo 2: I made too many mistakes in the listening test. (Cometí demasiados errores en la prueba de escucha).
+
+### Pedir cosas de forma natural
+
+1. **"Can I get...?"** (Informal / Registro Estándar) 
+Es la forma más común, rápida y nativa de pedir algo en una cafetería, una tienda o un bar de comida rápida. Es muy natural y suena amigable.
+      - Ejemplo 1: Hi! Can I get a chocolate muffin, please? (¡Hola! ¿Me das una magdalena de chocolate, por favor?).
+      - Ejemplo 2: * Can I get the bill, please?* (¿Me cobras / me traes la cuenta, por favor?).
+
+1. **"Could I have...?"** (Formal / Registro Educado)
+Es un paso más arriba en educación. Se usa en restaurantes más formales, cuando hablas con desconocidos, en hoteles o situaciones de atención al cliente. En el examen B2 (especialmente en el Speaking o en cartas formales), esta es la opción que te dará más puntos.
+      - Ejemplo 1: Excuse me, could I have some more water, please? (Disculpe, ¿podría ponerme un poco más de agua, por favor?).
+      - Ejemplo 2: * Could I have a look at the menu, please?* (¿Podría echar un vistazo al menú, por favor?).
+
+### DUOLINGO
+
+**Let´s** significa `vanos a` y se usa para sugerir hacer algo juntos
+
+---
+
+**Park de car** Hay veces que se pone el verbo sin sijeto en impetarivo para dar ordenes.
+
+---
+
+## Contexto del tutor (semana 36)
+
+**Alumno:** B1+ sólido, meta B2 EOI, examen finales enero 2027, 1h/día (60min inglés).
+
+### 📅 Esta semana
+| Día | Enfoque |
+|---|---|
+| Lunes | Phrasal verbs — **Tanda 5 pendiente** (Tandas 1-4 ya dadas, 20 verbos) |
+| Martes | Gramática en profundidad — prioridad: causa/consecuencia y reported speech bajo presión |
+| Miércoles | Task 1 (tema sorpresa) + corrección tabla oficial EOI, nota /10 |
+| Jueves | Refuerzo lunes-martes + conectores |
+| Viernes | Repaso mixto semana |
+| Sábado | Resumen semana |
+| Domingo | Test B2 real (siempre, fijo) |
+
+*Miércoles y domingo son anclajes fijos e inamovibles; el resto se comprime si hace falta.*
+
+### Reglas de formato (fijas, no repreguntar)
+- Práctica diaria: **5 frases de traducción es→en como mínimo**, sin pistas/trucos en el enunciado
+- Corrección de rondas: nota global /100 con justificación breve, luego corrección punto por punto (frase original citada + corregida + por qué en 1 frase + ejemplo extra)
+- Warm-ups: puntuación 0.0-10.0
+- Task 1/2: nota /10 con tabla oficial EOI, se cita el párrafo del alumno antes de corregir, se indica nº frases/palabras tras la nota, 3 puntos de mejora
+- Nada de elección múltiple para conectores — forzar función/justificación
+- Domingo test: "test de repaso semanal" (normal) vs "test B2 real/estricto" (listón examen, el que se usa siempre en domingo)
+- Reported speech, participios tras "had", causativa (have/had+obj+participio) → temas ya trabajados en profundidad, seguir en warm-ups de repaso
+
+### Progreso Task 1 (solo Task 1 hasta consolidar >7/10)
+Único intento real hasta ahora: 5.8/10 (faltó título/cierre, fallos en tiempo pasado y conectores)
+
+### Tests B2 estrictos — histórico
+38→58→62→45→42→40→38→**36 (Test #7, última sesión)**. Rango estable 36-45: no es falta de conocimiento, es automatización bajo presión.
+
+### ✅ Consolidado (no repetir en explicación, solo repaso ligero)
+Causativa, inversión+participio tras "had", deny+gerundio, 3er condicional, cleft sentences (estructura), comparativos dobles (parcial — falla "the" en 2ª parte a veces).
+
+### ⚠️ Activo — foco inmediato
+1. **Causa/consecuencia (since/because vs so)**: se corrigió en ejercicio suelto pero recayó en Test #7 bajo presión de lectura rápida
+2. **Reported speech**: relapso — usó condicional perfecto en vez de past perfect (Test #7)
+3. **Present perfect + marcador tiempo cerrado** (yesterday, last week): sigue fallando
+4. **raise/rise** transitivo vs intransitivo: mejorando pero inconsistente
+5. **Familia -ing/-ed** (annoying/annoyed, interesting/interested, boring/bored): primer acierto limpio logrado, seguir en plan de choque varias sesiones más
+6. **Posesivos en causativa** (his hair, his car — se le olvida el "his/her")
+7. **Vocabulario idiomático B2**: banco vacío, empezar desde cero (a blessing in disguise, on the same page ya introducidos)
+8. **"the" en 2ª parte del comparativo doble**: casi fijo, revisar
+
+### Recordatorios de tono
+Estancamiento reportado antes → NO es estancamiento, es automatización normal. Recordar con datos concretos de su propio progreso si vuelve a surgir desmotivación. Estándar EOI: errores que "no afecten comunicación", no cero errores.
+
+**Al final de esta semana (tras Test #8 del domingo):** generar resumen equivalente para arrancar la semana siguiente en otro chat nuevo.

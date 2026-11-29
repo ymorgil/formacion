@@ -1,5 +1,231 @@
 # 📘 Vocabulario
 
+## Conectores cat-6
+
+Elige la categoría según lo que quieres hacer. En cada una, arriba tienes la regla de **qué va detrás** y debajo los conectores imprescindibles.
+
+=== "Contraste"
+
+    **Detrás va:** frase nueva con punto (*however, on the other hand*) · sujeto + verbo (*although, whereas*) · solo nombre o -ing (*despite, in spite of*)
+
+    | Conector | Significado | Ejemplo |
+    |---|---|---|
+    | **however** | sin embargo | It was expensive. However, it was worth it. |
+    | **although** | aunque | Although it was raining, we went out. |
+    | **despite / in spite of** | a pesar de | Despite the rain, they played the match. |
+    | **whereas** | mientras que | She loves the city, whereas he prefers the countryside. |
+    | **on the other hand** | por otro lado | It's fast. On the other hand, it's unreliable. |
+
+=== "Causa"
+
+    **Detrás va:** sujeto + verbo (*because, since, as*) · solo nombre (*due to, owing to, because of*)
+
+    | Conector | Significado | Ejemplo |
+    |---|---|---|
+    | **because** | porque | We stayed in because it was raining. |
+    | **since / as** | ya que | Since it was late, we decided to leave. |
+    | **due to / owing to** | debido a | The flight was delayed due to bad weather. |
+
+=== "Consecuencia"
+
+    **Registro:** informal → *so* · formal → *therefore, as a result, consequently* (al principio de frase y con coma)
+
+    | Conector | Significado | Ejemplo |
+    |---|---|---|
+    | **so** | así que | It was raining, so we stayed in. |
+    | **therefore** | por lo tanto | She missed the train. Therefore, she was late. |
+    | **as a result** | como resultado | He didn't study. As a result, he failed the exam. |
+    | **consequently** | en consecuencia | The road was icy. Consequently, many accidents occurred. |
+
+=== "Adición"
+
+    **Registro:** formal → *moreover, furthermore* · neutro → *in addition, besides* · énfasis → *not only… but also*
+
+    | Conector | Significado | Ejemplo |
+    |---|---|---|
+    | **moreover** | es más | It's cheaper. Moreover, it's more efficient. |
+    | **furthermore** | además | Furthermore, the staff were excellent. |
+    | **in addition** | además | In addition to the salary, there are great benefits. |
+    | **not only… but also** | no solo… sino también | Not only is it fast, but it is also reliable. |
+
+=== "Ejemplos"
+
+    **Dónde:** dentro de la frase → *such as* · frase nueva → *for example, for instance*
+
+    | Conector | Significado | Ejemplo |
+    |---|---|---|
+    | **for example** | por ejemplo | Many factors affect health. For example, diet and sleep. |
+    | **for instance** | por ejemplo | Some sports, for instance football, are very popular. |
+    | **such as** | como | Soft skills such as communication are essential. |
+    | **in particular** | en particular | I enjoy travelling, in particular in Europe. |
+
+=== "Orden"
+
+    **Secuencia:** primero → segundo → último → cerrar
+
+    | Conector | Significado | Ejemplo |
+    |---|---|---|
+    | **firstly / to begin with** | en primer lugar | Firstly, consider the cost. |
+    | **secondly** | en segundo lugar | Secondly, think about the time. |
+    | **finally** | por último | Finally, we reviewed the results. |
+    | **in conclusion / to sum up** | en conclusión | To sum up, the results were positive. |
+
+??? note "Ver todos los conectores (tabla completa y esquema)"
+
+    **Resumen rápido por función**
+
+    | Función | Conectores | Ejemplo |
+    |---|---|---|
+    | Añadir | **moreover, furthermore, in addition, besides** | The hotel was expensive. Moreover, the service was poor. |
+    | Contrastar | **however, although, whereas, despite, nevertheless** | Although it was raining, we went out. |
+    | Causa | **since, as, due to, owing to** | The flight was delayed due to bad weather. |
+    | Consecuencia | **therefore, as a result, consequently** | She missed the train. As a result, she was late. |
+    | Ejemplificar | **for instance, such as, namely** | Some sports, such as football, are very popular. |
+    | Secuenciar | **firstly, subsequently, eventually, finally** | Firstly, we need to assess the situation. |
+    | Concluir | **in conclusion, to sum up, overall, all in all** | To sum up, the benefits outweigh the drawbacks. |
+
+    **Tabla completa**
+
+    | Conectores | Uso | Ejemplo |
+    |---|---|---|
+    | **CONTRASTE Y CONCESIÓN**{:.yerbold} |*Muestran una oposición o un cambio de dirección respecto a la idea anterior* |*(Estructura lógica: Idea A ➔ Giro inesperado / Idea B contraria)* |
+    | however / sin embargo | Une dos oraciones independientes; suele ir seguido de coma | It was expensive. However, it was worth it. |
+    | nevertheless / no obstante, aun así | Concesión formal; introduce contraste manteniendo la idea principal | The plan had flaws. Nevertheless, we proceeded. |
+    | nonetheless / aun así, de todas formas | Similar a "nevertheless", ligeramente menos formal | It was difficult. Nonetheless, she succeeded. |
+    | although / aunque | Introduce una oración subordinada de contraste | Although it was raining, we went out. |
+    | even though / aunque (énfasis fuerte) | Refuerza la concesión en una oración subordinada | Even though he was tired, he kept working. |
+    | whereas / mientras que | Contrasta dos ideas dentro de la misma oración | She loves the city, whereas he prefers the countryside. |
+    | while / mientras que, aunque | Expresa contraste o simultaneidad según el contexto | While I understand your point, I disagree. |
+    | on the other hand / por otro lado | Introduce una idea opuesta o alternativa | It's fast. On the other hand, it's unreliable. |
+    | in spite of / a pesar de | Va seguido de sustantivo o gerundio | In spite of the rain, they played the match. |
+    | despite / a pesar de | Uso formal similar a "in spite of" | Despite the rain, they played the match. |
+    | **CAUSA**{:.yerbold} |*Es el motivo o el origen de una situación. Responde a la pregunta ¿Por qué pasó esto?* | |
+    | due to / debido a | Introduce causa seguida de sustantivo | The flight was delayed due to bad weather. |
+    | owing to / a causa de | Similar a "due to", algo más formal | Owing to staff shortages, the shop closed early. |
+    | since / ya que | Introduce causa conocida o evidente | Since it was late, we decided to leave. |
+    | because / porque | Explica la razón directa de algo | We stayed in because it was raining. |
+    | As / como, ya que | Introduce una causa o razón conocida (similar a "since") | As you were out, I left a message. |
+    | **CONSECUENCIA**{:.yerbold} |*Es el resultado o el impacto derivado de una acción. Responde a la pregunta ¿Qué ocurrió como resultado?* | *Suelen ir al principio de la frase o tras un punto/punto y coma, seguidos de una coma.* |
+    | therefore / por lo tanto | Introduce una consecuencia lógica | She missed the train. Therefore, she was late. |
+    | as a result / como resultado | Conecta causa directa con consecuencia | He didn't study. As a result, he failed the exam. |
+    | consequently / en consecuencia | Expresa resultado lógico o natural | The road was icy. Consequently, many accidents occurred. |
+    | so / así que | Conector *informal* de consecuencia | It was raining, so we stayed in. |
+    | **ADICIÓN Y ÉNFASIS**{:.yerbold} |*Añaden más información o un argumento extra que apoya la misma dirección de la idea principal.* | |
+    | furthermore / además | Añade información extra de forma formal | The hotel was comfortable. Furthermore, the staff were excellent. |
+    | moreover / es más | Refuerza una idea anterior añadiendo otra | It's cheaper. Moreover, it's more efficient. |
+    | what is more / es más | Refuerza y amplía una idea | She speaks French. What is more, she's fluent in Mandarin. |
+    | in addition (to) / además de | Añade información adicional | In addition to the salary, there are great benefits. |
+    | besides / además de | Añade información adicional + informal| Besides the salary, there are great benefits. |
+    | not only...but also / no solo... sino también | Estructura enfática de adición | Not only is it fast, but it is also reliable. |
+    | indeed / de hecho | Confirma o refuerza una afirmación | This is indeed a very complex situation. |
+    | **ILUSTRACIÓN Y EJEMPLIFICACIÓN**{:.yerbold} |*Introducen un caso concreto para demostrar o aclarar la idea general.* | |
+    | for example / por ejemplo | Introduce un caso ilustrativo | Many factors affect health. For example, diet and sleep. |
+    | for instance / por ejemplo | Similar a "for example" | Some sports, for instance football, are very popular. |
+    | such as / como | Introduce ejemplos específicos dentro de un grupo | Soft skills such as communication are essential. |
+    | in particular / en particular | Destaca un elemento específico | I enjoy travelling, in particular in Europe. |
+    | particularly / especialmente | Enfatiza un caso concreto | I like fruits, particularly apples. |
+    | that is (to say) / es decir | Aclara o reformula una idea | The deadline is Q1, that is, the 31st of March. |
+    | i.e. / es decir | Abreviatura formal de aclaración | The meeting is on Friday, i.e., the last working day. |
+    | **ORDEN Y ESTRUCTURA DEL DISCURSO**{:.yerbold} | | |
+    | firstly / en primer lugar | Marca orden en discurso | Firstly, consider the cost. |
+    | secondly / en segundo lugar | Continúa una secuencia ordenada | Secondly, think about the time. |
+    | finally / por último | Cierra una secuencia | Finally, we reviewed the results. |
+    | to begin with / para empezar | Introduce el primer punto | To begin with, let me explain the context. |
+    | in conclusion / en conclusión | Resume ideas principales | In conclusion, the project was a success. |
+    | to sum up / en resumen | Sintetiza información | To sum up, the results were positive. |
+    | in other words / en otras palabras | Reformula una idea | The task is overdue. In other words, we're late. |
+    | as far as ... is concerned / en lo que respecta a | Introduce un tema específico | As far as the budget is concerned, we are on track. |
+
+    !!! success "ESQUEMA"
+          **CONTRASTE — ¿qué viene después?**
+
+          - Punto antes (frase nueva) → however, nevertheless, nonetheless, on the other hand
+          - Sujeto + verbo (con sorpresa) → although, even though, though
+          - Sujeto + verbo (sin sorpresa) → whereas, while
+          - Solo sustantivo / -ing → despite, in spite of
+
+          **CAUSA — ¿qué viene después?**
+
+          - Sujeto + verbo → because, since, as
+          - Solo sustantivo → due to, owing to, because of
+
+          **CONSECUENCIA — ¿qué registro?**
+
+          - Informal → so
+          - Formal → therefore, as a result, consequently
+
+          **ADICIÓN — ¿qué registro?**
+
+          - Formal → moreover, furthermore, what is more
+          - Neutro/informal → in addition (to), besides
+          - Énfasis fuerte → not only... but . also
+
+          **EJEMPLOS**
+
+          - Ejemplo dentro de la frase → such as
+          - Ejemplo en frase nueva → for example, for instance
+          - Destacar un caso concreto → in particular, particularly
+
+          **ORDEN**
+
+          - Primero → firstly / to begin with
+          - Segundo → secondly
+          - Último → finally
+          - Cerrar/resumir → in conclusion, to sum up
+
+#### Combinar conectores 
+No basta con poner el conector — el verbo también tiene que estar en el tiempo correcto según lo que cuentas:
+
+- **Hecho puntual, ya pasado** → past simple: *Then, I left the house.*
+- **Algo que pasó ANTES del punto en el que estás narrando** (por eso "before that") → past perfect: *Before that, I had packed my bag.*
+- **Dos cosas pasando a la vez, una interrumpe a la otra** → past continuous + past simple: *While I was walking, it started to rain.*
+
+**Ejemplo de párrafo bien construido, combinando todo:**
+
+*"First, I woke up at 7 am. Before that, I had set my alarm the night before, just in case. Then, I had breakfast and got ready for work. While I was walking to the bus stop, it started to rain. Finally, I arrived at the office, a bit late but not too stressed."*
+
+## Conjunciones 3 cat
+
+*Una conjunción une dos oraciones, cláusulas o palabras. Sin ellas, las frases quedan sueltas y desconectadas.*
+
+=== "Coordinantes"
+
+    **FANBOYS:** unen dos ideas del mismo nivel. Si unen dos oraciones completas, coma delante (*It was late, so we left.*)
+
+    | Conjunción | Significado | Ejemplo |
+    |---|---|---|
+    | **for** | pues | She was tired, for she had worked all day. |
+    | **and** | y | I like coffee and tea. |
+    | **nor** | ni | He doesn't smoke, nor does he drink. |
+    | **but** | pero | It's cold but sunny. |
+    | **or** | o | Do you want coffee or tea? |
+    | **yet** | sin embargo | She's young, yet very wise. |
+    | **so** | así que | It was late, so we left. |
+
+=== "Subordinantes"
+
+    **Detrás va:** sujeto + verbo. Introducen una cláusula que depende de la principal y pueden ir al principio (con coma) o en medio.
+
+    | Conjunción | Significado | Ejemplo |
+    |---|---|---|
+    | **because** | porque | I stayed home because it was raining. |
+    | **although / even though** | aunque | Although it was late, she kept working. |
+    | **if / unless** | si / a menos que | Don't go unless you're ready. |
+    | **when / as soon as** | cuando / en cuanto | I'll call you as soon as I land. |
+    | **while** | mientras | She listens to music while she works. |
+    | **so that** | para que | Speak clearly so that everyone understands. |
+
+=== "Correlativas"
+
+    **Van en pareja:** conectan dos ideas equivalentes.
+
+    | Conjunción | Significado | Ejemplo |
+    |---|---|---|
+    | **both… and** | tanto… como | Both Tom and Lisa came. |
+    | **either… or** | o… o | You can either stay or go. |
+    | **neither… nor** | ni… ni | Neither Mark nor Sue called. |
+    | **not only… but also** | no solo… sino también | She is not only smart but also kind. |
+
 ## -ed and -ing adjectives
 
 En español decimos **"aburrido"** para las dos cosas: *estoy aburrido* y *la peli es aburrida*. En inglés son **dos palabras distintas**, y elegir mal cambia el sentido: *I'm bored* (estoy aburrido) ≠ *I'm boring* (soy un aburrido 😅).

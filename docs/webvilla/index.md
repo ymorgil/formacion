@@ -13,8 +13,8 @@ Eso es suficiente para construir componentes visuales consistentes (tarjetas, ac
 
 ## Contenido
 
-- **[Snippets](snippets/tarjeta-noticia.md)** — cada snippet con código, vista previa y dónde pegarlo.
-- **[Guías](guias/claude-chrome-divi.md)** — qué es un snippet, y cómo usar Claude en Chrome para tareas repetitivas de mantenimiento en `wp-admin` (revisar enlaces, imágenes destacadas, rellenar campos...).
+- **[Snippets](tarjeta-noticia.md)** — cada snippet con código, vista previa y dónde pegarlo.
+- **[Guías](claude-chrome-divi.md)** — qué es un snippet, y cómo usar Claude en Chrome para tareas repetitivas de mantenimiento en `wp-admin` (revisar enlaces, imágenes destacadas, rellenar campos...).
 
 ## Flujo de trabajo recomendado
 
