@@ -257,3 +257,27 @@ Filas separadoras en tablas: solo la 1.ª celda tiene contenido (LUGARES, COSAS.
 [data-md-color-scheme="slate"] .md-typeset table:not([class]) tbody tr:has(> td:first-child:not(:empty)):not(:has(> td:not(:first-child):not(:empty))) td {
   background: rgba(255,255,255,.06);
 }
+
+
+/* Tablas con encabezado vacío (| | |): se oculta la fila de cabecera */
+.md-typeset table thead:not(:has(th:not(:empty))) { display: none; }
+
+
+/* Plan de 3 bloques (??? tipos): tabla a todo el ancho, 1.ª columna estrecha */
+.md-typeset details.tipos .md-typeset__table, .md-typeset details.tipos table { width: 100% !important; }
+.md-typeset details.tipos td:first-child { width: 15%; white-space: nowrap; }
+.md-typeset details.tipos td { vertical-align: top; }
+.md-typeset details.tipos th { background: var(--yer-t); color: var(--yer-c) !important; }
+
+
+/* Caja plegable de práctica (??? example practica): azul cielo suave */
+.md-typeset details.practica {
+  --yer-c:#2f6f9f; --yer-bd:#b7d7ee; --yer-m:#5aa9dd; --yer-t:#e1f0fa; --yer-bg:#f6fbfe;
+  border: 1px solid var(--yer-bd); border-left: 5px solid var(--yer-m); border-radius: 10px;
+  background: var(--yer-bg); box-shadow: 0 2px 8px rgba(0,0,0,.04);
+}
+.md-typeset details.practica > summary { background: var(--yer-t); color: var(--yer-c); font-weight: 700; }
+.md-typeset details.practica > summary::before, .md-typeset details.practica > summary::after { background-color: var(--yer-c); }
+.md-typeset details.practica strong { color: var(--yer-c); }
+[data-md-color-scheme="slate"] .md-typeset details.practica { background: rgba(255,255,255,.03); border-color: rgba(255,255,255,.12); border-left-color: var(--yer-m); }
+[data-md-color-scheme="slate"] .md-typeset details.practica > summary { background: rgba(255,255,255,.06); color: var(--yer-bd); }

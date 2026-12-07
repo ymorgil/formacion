@@ -10,21 +10,21 @@ Hablas tú solo sobre un tema de la tarjeta.
 
 !!! success estructura "Estructura · monólogo"
 
-    1. **Start** — saluda, di tu nombre y el tema.
-    2. **Introduction** — engancha a quien te escucha: una pregunta retórica, un dato curioso o un hecho conocido.
-    3. **Main points** — 2-3 puntos, cada uno con un ejemplo; preséntalos, enuméralos y pasa de uno a otro.
+    1. **Introduction** — saluda, di tu nombre y el tema; si la tarjeta plantea una pregunta, respóndela.
+    2. **Main point 1** — tu primera idea, con un ejemplo.
+    3. **Main point 2** — tu segunda idea, con otro ejemplo; enlázala con la anterior.
     4. **Your opinion** — di qué piensas (y, si puedes, con una opinión fuerte).
-    5. **Conclusion** — resume, añade un último punto y cierra dando las gracias.
+    5. **Conclusion** — resume en una frase y cierra dando las gracias.
 
 !!! quote frases "💬 Frases clave para memorizar"
 
-    | Parte | Frases |
-    |-------|--------|
-    | **Start** | 1. **How to start:** *Good morning. My name is ___ and today I'm going to talk about ___.* |
-    | **Introduction** | 1. **Rhetorical question:** *Are children and teenagers watching too much TV these days?*<br>2. **Interesting fact:** *Did you know that…?*<br>3. **Stating a fact:** *As everybody knows, …* |
-    | **Main points** | 1. **Introducing a point:** *First of all, I would like to point out…*<br>2. **Enumerating points:** *In addition, … / Moreover, …*<br>3. **Moving to the next point:** *This leads directly to my next point.* |
-    | **Your opinion** | 1. **Giving your opinion:** *As I see it, …*<br>2. **Giving your opinion:** *It seems to me that…*<br>3. **Giving a strong opinion:** *I strongly believe that…* |
-    | **Conclusion** | 1. **Final points:** *Last but not least, …*<br>2. **Concluding:** *To sum up, …*<br>3. **Final sentence:** *And that is all I wanted to say about this topic. Thank you for listening.* |
+    | | |
+    |---|---|
+    | **Introduction** | 1. **How to start:** *Good morning. My name is ___ and today I'm going to talk about ___.*<br>2. **Answering the question:** *To answer the question, I think that…* |
+    | **Main point 1** | 1. **Introducing a point:** *First of all, I would like to point out… / The main problem is…*<br>2. **Giving an example:** *For example, …*<br>3. **Personal experience:** *When I was younger… but now…* |
+    | **Main point 2** | 1. **Moving to the next point:** *This leads directly to my next point.*<br>2. **Moving to the next point:** *Let's now move on to…*<br>3. **Adding more:** *Moreover, … / Another example of this is…* |
+    | **Your opinion** | 1. **Giving your opinion:** *As I see it, … / It seems to me that…*<br>2. **Giving a strong opinion:** *I strongly believe that…*<br>3. **Giving advice:** *My advice would be…* |
+    | **Conclusion** | 1. **Concluding:** *To sum up, …*<br>2. **Final sentence:** *That is all I wanted to say about this topic. Thank you for listening.* |
 
 !!! tip consejos "💡 5 consejos"
 
@@ -34,6 +34,20 @@ Hablas tú solo sobre un tema de la tarjeta.
     4. **No te repitas:** no abuses de *I think* / *In my opinion* (usa *In my view, I feel that, As far as I'm concerned*) y, para retomar algo, *As I mentioned earlier, …*
     5. **Controla el tiempo y olvídate del tribunal:** mira al examinador, no a las notas; también apuntan lo bueno que dices, no solo tus errores. Practica a menudo y grábate.
 
+??? example practica "🔗 Cómo alargar frases"
+
+    **Una frase larga es una frase corta más un conector:** `because`, `so`, `for example`, `when`, `if`, `although`, `in my case`.
+
+    **Práctica:** coge cualquier palabra suelta (*holidays, mobile phone, weekend…*) y dila en voz alta con 3 frases:
+
+    1. **Qué:** *I usually…*
+    2. **Por qué:** *…because…*
+    3. **Ejemplo tuyo:** *For example, last…*
+
+    > *Holidays* → I usually go to the beach in summer **because** I love swimming. **For example**, last August I spent a week in Lanzarote with my family.
+
+    >**Truco**: después del ejemplo, pregúntate: ¿qué hice allí? y ¿qué tal fue?. Esas dos preguntas te dan una o dos frases más cada vez.
+
 ??? note "Si la tarea parte de una foto o un gráfico"
 
     1. **Describe lo que se ve, en general:** *The picture shows a group of people… In the foreground / background, there is…*
@@ -42,17 +56,6 @@ Hablas tú solo sobre un tema de la tarjeta.
     4. **Relaciónalo con tu experiencia u opinión:** *This reminds me of… / Personally, I think this shows…*
 
     > **Error típico:** limitarse a listar objetos (*There is a table. There is a chair.*) sin conectar ideas ni interpretar.
-
-??? note "Plantilla para los minutos de preparación"
-
-    ```
-    Tema: ___________
-    Idea 1: ___________ (ejemplo: ___________)
-    Idea 2: ___________ (ejemplo: ___________)
-    Vocabulario que quiero usar: ___________
-    Opinión fuerte: ___________
-    Frase de cierre: ___________
-    ```
 
 ## T2 Conversación
 
@@ -68,8 +71,8 @@ Conversas con otro candidato (o con el examinador). Se evalúa **mantener una co
 
 !!! quote frases "💬 Frases clave para memorizar"
 
-    | Parte | Frases |
-    |-------|--------|
+    | | |
+    |---|---|
     | **Open** | 1. **Giving your opinion:** *I'd say that…*<br>2. **Giving your opinion:** *In my view, …*<br>3. **Giving your opinion:** *From my point of view, …* |
     | **Ask** | 1. **Asking for an opinion:** *What do you think about…?*<br>2. **Asking for an opinion:** *How do you see it?*<br>3. **Asking for an opinion:** *Do you agree with me?* |
     | **React** | 1. **Agreeing:** *That's a fair point.*<br>2. **Agreeing:** *I couldn't agree more.*<br>3. **Disagreeing politely:** *I see your point, but…* |

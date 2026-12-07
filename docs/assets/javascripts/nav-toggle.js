@@ -20,12 +20,15 @@ document.addEventListener("DOMContentLoaded", function () {
     localStorage.setItem(STORAGE_KEY, expanded ? "1" : "0");
   }
 
-  // Restaurar estado guardado al cargar la página
-  const saved = localStorage.getItem(STORAGE_KEY) === "1";
-  setState(saved);
+  // Estado guardado; si es la primera visita (no hay nada guardado), el menú empieza desplegado
+  function isExpanded() {
+    const v = localStorage.getItem(STORAGE_KEY);
+    return v === null ? true : v === "1";
+  }
+  setState(isExpanded());
 
   btn.addEventListener("click", () => {
-    const currentlyExpanded = localStorage.getItem(STORAGE_KEY) === "1";
+    const currentlyExpanded = isExpanded();
     setState(!currentlyExpanded);
   });
 });
