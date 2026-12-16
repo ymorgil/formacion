@@ -230,61 +230,7 @@ Solo se añade `by + persona` al final si es estrictamente necesario o important
     - **It is believed that** the criminal escaped. (Se cree que el criminal escapó).
     - **It is expected that** prices will rise. (Se espera que los precios suban).
 
-## 07 Estilo formal e informal
-
-Es muy importante conocer estas diferencias de registro porque puedes ofender o molestar si hablas de forma demasiado informal con una persona mayor, profesor o un jefe, o puedes sonar raro si hablas demasiado formal a gente de tu misma edad.
-
-??? bug "PATRONES"
-    **FORMAL**
-
-    - **Would like** en vez de "want"
-    - **Could/Would** you en vez de "Can you"
-    - **Whether** en vez de "if" (en preguntas indirectas formales)
-    - Nada de contracciones: "I am" no "I'm", "cannot" no "can't"
-    - Frases más largas y educadas, sin ir directo al grano
-    - Verbos de origen latino (request, receive)
-
-    **INFORMAL**
-
-    - Contracciones todo el tiempo (I'm, can't, it's)
-    - Frases cortas, directas
-    - Expresiones coloquiales (a lot, guys, stuff)
-    - Phrasal verbs (ask for, get)
-
-??? example "EJEMPLOS"
-    **FORMAL**
-
-    - Peticiones corteses: **"I'd like to..."** / **"Would it be possible to...?"** en vez de traducir literalmente "quiero" o "podría ser posible".
-    > **Would it be possible** for me to take Friday off?
-    - **Thank you very much for your** help.
-    - I am unable to attend due to a prior commitment.
-    - **"Dear Sir/Madam,"** (si no sabes el nombre) o **"Dear [Name],"** si lo conoces.
-    - Para empezar cartas formales es **"I am writing to** ask... "
-    - Peticiones: "**if you could** give me information..."
-    - "**I would prefer to** update my level"
-    - Unfortunately, I will be unable to
-    - Dear [Name], I am writing to let you know that I **will be unable to attend** tomorrow's meeting due to an unexpected commitment. **Please let me know if** this causes any inconvenience. Thank you for your understanding.
-
-    **INFORMAL**
-
-
-
-
-
-
-??? tip "Usos avanzados (B2/C1)"
-    - Para dar **énfasis en registro formal**, se usa la **inversión** tras adverbios negativos o restrictivos (_not only, rarely, never, under no circumstances_), invirtiendo sujeto y auxiliar.
-    > "I have never seen such a mess" → **Never have I seen** such a mess.
-    - En estilo formal escrito se evita el uso de **phrasal verbs** y **frases sueltas (fragmentos)**, prefiriendo estructuras de **nominalización** (convertir el verbo en sustantivo) para dar un tono más académico.
-    > Informal: _They decided to increase prices, so customers complained._ ➞ Formal: _The **decision to increase prices** resulted in customer complaints._
-
-    - **Voz pasiva:** el estilo formal la usa mucho más para sonar objetivo e impersonal.
-    > Informal: *They cancelled the flight.* ➞ Formal: *The flight was cancelled.*
-
-    - **Preguntas indirectas:** más habituales en formal para suavizar la petición.
-    > Informal: *Where's the office?* ➞ Formal: *Could you tell me where the office is?*
-
-## 08 Comparatives
+## 07 Comparatives
 
 Usamos los **comparativos** para comparar **dos** cosas o para hablar de un cambio, y los **superlativos** para destacar **una entre un grupo**.
 
@@ -352,7 +298,7 @@ Usamos los **comparativos** para comparar **dos** cosas o para hablar de un camb
 
 *Fuente: libro «Grammar U3 · Comparatives and superlatives» del curso ING B1 (Campus), basado en British Council y test-english.com.*
 
-## 09 Quantifiers
+## 08 Quantifiers
 Los *quantifiers* indican **cantidad** de algo. La elección correcta depende de si el sustantivo es **countable** (contable) o **uncountable** (incontable), y de si la oración es afirmativa, negativa o interrogativa. En B2/C1 es esencial no solo usarlos bien, sino también matizar (e.g., *most of the*, *all of the*).
 
 | Quantifier | Pronunciación | Significado | Uso | Ejemplo |
@@ -384,7 +330,7 @@ Los *quantifiers* indican **cantidad** de algo. La elección correcta depende de
 - *Each* y *every* van siempre con verbo en **singular**: *Each of them **is** responsible.*
 - *Both*, *either*, *neither* → siempre para **exactamente dos** elementos.
 
-## 10 Pronombres
+## 09 Pronombres
 
 ### Personales
 <hr style="height: 2px; background-color: #3aa; margin-top: -20px;" >
@@ -585,7 +531,7 @@ Las *Wh- questions* preguntan por información específica. En B2/C1 debes domin
     - **How — no solo "cómo", sino también "en qué estado"**: *how* no siempre pregunta por el modo en que se hace algo, también se usa para preguntar por el estado o la valoración de algo.
       > *How are you?* (¿Cómo estás?) / *How was the trip?* (¿Qué tal el viaje?)
 
-## 11 Adverbios
+## 10 Adverbios
 
 ### Frecuencia
 Los *adverbs of frequency* indican **con qué regularidad** ocurre algo. En B2/C1 se evalúa no solo el uso correcto sino también la **posición** en la oración y el registro (formal vs. informal).
@@ -671,7 +617,7 @@ Estas expresiones de frecuencia van normalmente **al inicio o al final** de la o
     - **Diferencia de significado según el artículo**: cambiar el artículo puede cambiar el sentido de la oración (genérico vs. específico).
       > **Ø Life** is unpredictable. (la vida en general) vs. **The life** he led was full of adventure. (una vida concreta)
 
-## 12 Preposiciones
+## 11 Preposiciones
 Palabra que indica la relación entre dos elementos de la oración: puede expresar lugar, tiempo, movimiento, causa, etc. Siempre va seguida de un sustantivo, pronombre o gerundio.
 
 | Palabra | Pronunciación | Significado | Ejemplo |
@@ -709,7 +655,7 @@ Palabra que indica la relación entre dos elementos de la oración: puede expres
 | up | ap | hacia arriba | *The cat jumped up the tree.* — El gato subió al árbol. |
 | down | dáun | hacia abajo | *She ran down the stairs.* — Bajó las escaleras corriendo. |
 
-## 13 Warm-up
+## 12 Warm-up
 
 ### used to / Would
 

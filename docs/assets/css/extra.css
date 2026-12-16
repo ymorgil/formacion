@@ -97,7 +97,7 @@ WRITING · Cajas en tonos suaves (Tipos, Estructura, Frases clave, Consejos)
 Uso:  !!! success estructura "Estructura"   ·   !!! quote frases "..."   ·   !!! tip consejos "..."   ·   !!! question tipos "..."
 --------------------------------------------------------------------------------------------------------------------*/
 .md-typeset .admonition.estructura { --yer-c:#2b7a70; --yer-bd:#a8dcd3; --yer-m:#4db6ac; --yer-t:#d9f2ee; --yer-bg:#f5fbfa; }
-.md-typeset .admonition.frases     { --yer-c:#8a6a12; --yer-bd:#eed99a; --yer-m:#e3b93f; --yer-t:#fbf0cc; --yer-bg:#fffcf3; }
+.md-typeset .admonition.frases     { --yer-c:#1e6a86; --yer-bd:#a6d6e7; --yer-m:#45a5c8; --yer-t:#dcf0f7; --yer-bg:#f4fafd; }
 .md-typeset .admonition.consejos   { --yer-c:#a9493a; --yer-bd:#f3c1b5; --yer-m:#e8826a; --yer-t:#fde3dc; --yer-bg:#fff8f6; }
 .md-typeset .admonition.tipos      { --yer-c:#5e4a85; --yer-bd:#d3c6ea; --yer-m:#9b85c4; --yer-t:#ece4f7; --yer-bg:#faf8fd; }
 
@@ -206,7 +206,7 @@ Títulos H2 con estilo de banda (todos los ## del sitio)
 Cajas de colores también en su versión plegable (??? estructura / frases / consejos / tipos)
 --------------------------------------------------------------------------------------------------------------------*/
 .md-typeset details.estructura { --yer-c:#2b7a70; --yer-bd:#a8dcd3; --yer-m:#4db6ac; --yer-t:#d9f2ee; --yer-bg:#f5fbfa; }
-.md-typeset details.frases     { --yer-c:#8a6a12; --yer-bd:#eed99a; --yer-m:#e3b93f; --yer-t:#fbf0cc; --yer-bg:#fffcf3; }
+.md-typeset details.frases     { --yer-c:#1e6a86; --yer-bd:#a6d6e7; --yer-m:#45a5c8; --yer-t:#dcf0f7; --yer-bg:#f4fafd; }
 .md-typeset details.consejos   { --yer-c:#a9493a; --yer-bd:#f3c1b5; --yer-m:#e8826a; --yer-t:#fde3dc; --yer-bg:#fff8f6; }
 .md-typeset details.tipos      { --yer-c:#5e4a85; --yer-bd:#d3c6ea; --yer-m:#9b85c4; --yer-t:#ece4f7; --yer-bg:#faf8fd; }
 .md-typeset details.estructura, .md-typeset details.frases, .md-typeset details.consejos, .md-typeset details.tipos {

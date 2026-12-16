@@ -27,8 +27,8 @@ Escribir bien en el examen no es solo "no cometer errores": es **responder exact
 
 !!! quote frases "💬 Frases clave para memorizar"
 
-    | Parte | Frases |
-    |-------|--------|
+    | | |
+    |---|---|
     | **Greeting** | *Hi Sandy,* |
     | **Opening** | 1. *It's so good to read your email!*<br>2. *I'm really (great / sorry) to read your news.*<br>3. *Hope you're doing well. How are things going?* |
     | **Main 1, 2, 3** | 1. *I'd prefer to relax at home* ***because*** *I'll probably be tired after the trip.*<br>2. ***As for*** *climbing, I'm afraid I can't* ***because*** *I hurt my knee last week.*<br>3. ***How about*** *visiting some art galleries? What do you think?* |
@@ -43,20 +43,6 @@ Escribir bien en el examen no es solo "no cometer errores": es **responder exact
     4. **Tiempos verbales:** present perfect para novedades (*I've just finished…*), past simple con *last week*, y *will / going to* para planes (*I'm going to arrive on Friday*).
     5. **Forma:** coma tras el saludo, la despedida y el conector al empezar frase (*However, … / As for climbing, …*). Párrafos separados por una línea en blanco, que parezca un e-mail real.
 
-### Informal vs formal
-
-| Parte | 😊 Informal (amigo o familiar) | 👔 Formal (empresa, institución o desconocido) |
-|---|---|---|
-| **Saludo** | *Hi Anna,* / *Dear John,* | *Dear Sir or Madam,* / *Dear Mr Smith,* |
-| **Apertura** | *How are you? Thanks for your last email.*<br>*I hope you're doing well.* | *I am writing to enquire about…*<br>*I am writing with regard to…* |
-| **Cuerpo** (1-2 párrafos) | Lenguaje coloquial, contracciones (*I'm, don't, can't*), frases cortas | Sin contracciones, vocabulario preciso, tono neutro y respetuoso |
-| **Cierre** | *Write back soon!*<br>*Can't wait to hear from you.* | *I look forward to hearing from you.*<br>*Please do not hesitate to contact me.* |
-| **Despedida** | *Best,* / *Take care,* / *Love,* | *Yours faithfully,* (si no sabes su nombre)<br>*Yours sincerely,* (si sabes su nombre) |
-
-> **Error típico:** mezclar registro formal e informal en el mismo texto (empezar con "Dear Sir/Madam" y despedirse con "Bye!"). El registro debe ser coherente de principio a fin.
-
-**Por nivel:** en B2 se espera cierta elaboración argumentativa (quejas, sugerencias); en C1 se valora la precisión del registro y el uso de fórmulas menos comunes (**I would be most grateful if**..., **Should you require further information**...).
-
 ## 📝 Blog entry
 
 !!! success estructura "Estructura · blog entry (~100–125 palabras)"
@@ -69,8 +55,8 @@ Escribir bien en el examen no es solo "no cometer errores": es **responder exact
 
 !!! quote frases "💬 Frases clave para memorizar"
 
-    | Parte | Frases |
-    |-------|--------|
+    | | |
+    |---|---|
     | **Information** | 1. Catchy title + on date <br>2. *Is online learning better than face-to-face classes?*<br>3. *Posted by LanguageLover on 10 November 2026, 18:30* |
     | **Introduction** | 1. **Catching attention:** *Have you ever…? (¿Alguna vez has... ?*<br>2. **Catching attention:** *The reason I am writing this is…*<br>3. **Catching attention:** *Can you imagine…?* |
     | **Main part 1** | 1. **Starting the main part:** *Firstly / To start with, …*<br>2. **Expressing an opinion:** *I'd like to share my experiences / thoughts with you.*<br>3. **Giving examples:** *For example / For instance, …* |
@@ -85,35 +71,58 @@ Escribir bien en el examen no es solo "no cometer errores": es **responder exact
     4. **Gramática de la unidad:** comparativos (*more flexible than*), superlativos (*the best option*), *-ed/-ing* (*I felt bored / it was boring*). Si narras, mantén el pasado (*have → had, feel → felt*).
     5. **Conecta y separa:** al menos 3 conectores distintos (*However, In addition, For example, That's why, So*) y párrafos separados: intro · 1–2 de desarrollo · final.
 
-## 💭 Essay de opinión
+## 💭 Essay (for and against)
 
-!!! success estructura "Estructura · opinion essay / composition"
+Ensayo de **ventajas e inconvenientes** (*pros and cons*): presentas las dos caras de un tema y das tu opinión **solo al final**. Estilo **formal**: sin contracciones (*do not, it is*) ni expresiones coloquiales. **B1:** ~120-160 palabras.
 
-    1. **Title** — corto, directo, relacionado con el tema (no una frase completa).
-    2. **Introduction** (párrafo 1) — presenta el tema de forma general **parafraseando el enunciado, no copiándolo**, y anuncia los puntos que vas a tratar.
-    3. **Main part 1** (párrafo 2) — argumentos a favor (o ventajas), cada uno con un ejemplo concreto.
-    4. **Main part 2** (párrafo 3) — argumentos en contra (o desventajas / un matiz distinto), con su propio ejemplo.
-    5. **Conclusion** (párrafo 4) — tu opinión personal clara, sin repetir literalmente lo ya dicho, y una reflexión final o recomendación.
+!!! success estructura "Estructura · for and against essay"
+
+    1. **Title** — corto y claro, muchas veces en forma de pregunta.
+    2. **Introduction** — presenta el tema **sin opinar** y anuncia que tiene ventajas e inconvenientes.
+    3. **For** (2-3 ideas) — ventajas o argumentos a favor, cada uno con un ejemplo.
+    4. **Against** (2-3 ideas) — inconvenientes o argumentos en contra, cada uno con un ejemplo.
+    5. **Conclusion** — balance final y **tu opinión**.
 
 !!! quote frases "💬 Frases clave para memorizar"
 
-    | Parte | Frases |
-    |-------|--------|
-    | **Title** | 1. *Online Work or Personal Life?*<br>2. *Social Media: Friend or Enemy?*<br>3. *The Pros and Cons of Remote Work* |
-    | **Introduction** | 1. ***Nowadays,*** *it is often said that…*<br>2. *One of the most debated issues today is…*<br>3. *In this essay, I will discuss both perspectives before giving my own opinion.* |
-    | **Main part 1** | 1. ***Firstly,*** *one of the main advantages is that…*<br>2. *A strong argument in favour of this is…* ***For instance,*** *…*<br>3. ***Moreover / What is more,*** *…* |
-    | **Main part 2** | 1. ***On the other hand,*** *some people believe that…*<br>2. ***However,*** *it could be argued that…*<br>3. ***Not only does it…, but it also…*** |
-    | **Conclusion** | 1. ***In conclusion / All things considered,*** *I believe that…*<br>2. ***In my view / As far as I am concerned,*** *…*<br>3. *The best solution would be to…* |
+    | | |
+    |---|---|
+    | **Title** | 1. *Renting or buying a home: which is better?*<br>2. *Living in the city or in the countryside?*<br>3. *Shopping online: pros and cons* |
+    | **Introduction** | 1. **Presenting the topic:** *Nowadays, more and more people…*<br>2. **Presenting the topic:** *… is a controversial issue.*<br>3. **Announcing both sides:** *There are both advantages and disadvantages to…* |
+    | **For** | 1. **First side:** *On the one hand, … / Firstly, …*<br>2. **Advantage:** *One major advantage of… is that…*<br>3. **Adding and examples:** *In addition / Moreover, … For example, …* |
+    | **Against** | 1. **Other side:** *On the other hand, … / However, …*<br>2. **Disadvantage:** *One disadvantage / drawback is… / Another problem is that…*<br>3. **Adding:** *Furthermore, …* |
+    | **Conclusion** | 1. **Concluding:** *In conclusion / To sum up / All things considered, …*<br>2. **Your opinion:** *Personally, I believe that… / It seems to me that…*<br>3. **Balance:** *The advantages outweigh the disadvantages.* |
 
 !!! tip consejos "💡 5 consejos"
 
-    1. **Registro semi-formal** (revista de opinión): primera persona permitida porque es tu opinión, pocas contracciones y nada de coloquialismos ni jerga.
-    2. **Parafrasea el enunciado en la intro**, no lo copies, y guarda tu opinión clara y firme para la conclusión.
-    3. **Contraargumenta:** en B2 se espera reconocer el punto de vista contrario antes de rebatirlo; en C1 se valora una postura matizada, no binaria: *While it is true that…, it is also important to consider…*
-    4. **Conectores de organización y contraste:** *Firstly, Secondly, Moreover, However, On the other hand, Therefore*. Revisa el [esquema de conectores](06-vocabulary.md#conectores-cat-6).
-    5. **Luce estructuras B2, una por párrafo:** comparativo doble (*The more…, the…*), inversión (*Not only do we…*), condicional (*If I had…, I would…*), pasiva o relativas.
+    1. **Planifica 5 minutos:** 2-3 ideas a favor y 2-3 en contra, cada una con un ejemplo concreto.
+    2. **Equilibrio:** los dos párrafos centrales con una extensión parecida.
+    3. **Sin «I» en el desarrollo:** usa *people, many young people, some argue that…*; tu opinión aparece **solo en la conclusión**.
+    4. **Vocabulario preciso:** *affordable, convenient, crowded, mortgage* en lugar de *good, bad, nice*. Usa modales (*have to, should, can*) y comparativos (*cheaper than*).
+    5. **Revisa:** sin contracciones, coma tras los conectores (*However,*), al menos 5 conectores distintos y número de palabras de la tarea.
 
-!!! example "*"Some people think social media has more disadvantages than advantages. Discuss both views and give your opinion." (150-200 words)*"
+??? example "Modelo comentado: Renting or buying a home: which is better? (≈145 palabras)"
+
+    **Renting or buying a home: which is better?**
+
+    **Nowadays**, many young people have to decide whether to rent a flat or buy their own home. Both options have advantages and disadvantages. **(introducción sin opinar)**
+
+    **On the one hand**, renting is more flexible. **For example**, if you find a new job in another city, you can move easily. **In addition**, tenants do not have to pay for repairs, because that is the landlord's responsibility. **(For: 2 ideas con ejemplo)**
+
+    **On the other hand**, rent is often very expensive and you never own the property. **Moreover**, the landlord can decide to sell the flat, so you may have to move. Buying a house, **however**, is a long-term investment, **although** you usually need a large mortgage. **(Against)**
+
+    **In conclusion**, I believe that renting is a good option for young people who are starting their careers, but buying is better for those who want stability. **(opinión solo aquí)**
+
+??? note "Temas típicos con ideas a favor y en contra"
+
+    | Tema | For | Against |
+    |---|---|---|
+    | **City vs countryside** | jobs, transport, entertainment | noise, pollution, expensive housing |
+    | **Shopping online** | cheaper, more choice, home delivery, no queues | can't try things on, scams, returns, no human contact |
+    | **Sharing a flat** | cheaper bills, company, sharing chores | less privacy, arguments about cleaning, noise |
+    | **Local shops vs shopping centres** | local economy, personal service | less variety, higher prices, parking |
+
+??? example "Otro modelo: *"Some people think social media has more disadvantages than advantages. Discuss both views and give your opinion." (150-200 words)*"
       Nowadays, social media platforms are part of almost everyone's daily routine. **(introducción parafraseando el tema, sin copiar el título literalmente)** While some people argue that they cause more harm than good, others believe their benefits outweigh the risks. In this essay, I will discuss both perspectives before giving my own opinion.
       
       On the one hand, social media can have a negative impact on mental health. **(conector de contraste + idea 1)** Constant exposure to curated images of other people's lives, for instance, often leads to feelings of inadequacy and anxiety. **(ejemplificación con "for instance")** Furthermore, the amount of time spent online can reduce face-to-face interaction with family and friends. **(conector de adición)**
@@ -138,8 +147,8 @@ Combina descripción objetiva y opinión personal sobre un libro, película, ser
 
 !!! quote frases "💬 Frases clave para memorizar"
 
-    | Parte | Frases |
-    |-------|--------|
+    | | |
+    |---|---|
     | **Introducción** | 1. *I recently watched / read / visited…*<br>2. *It is set in… and tells the story of…*<br>3. *If you are looking for…, keep reading.* |
     | **Descripción** | 1. *The plot revolves around…*<br>2. *The atmosphere is relaxed / lively / cosy.*<br>3. *The highlight of the evening was…* |
     | **Valoración** | 1. *What struck me most was…*<br>2. *The only drawback is that…*<br>3. *Overall, it falls short of expectations because…* |
@@ -167,8 +176,8 @@ Un informe se diferencia claramente de un ensayo en el formato: usa **títulos y
 
 !!! quote frases "💬 Frases clave para memorizar"
 
-    | Parte | Frases |
-    |-------|--------|
+    | | |
+    |---|---|
     | **Introduction** | 1. *The aim of this report is to…*<br>2. *This report is based on a survey / interviews with…*<br>3. *It is intended for…* |
     | **Findings** | 1. *Findings show that…*<br>2. *According to the survey, most students…*<br>3. *It was found that…* |
     | **Recommendations** | 1. *It is recommended that…*<br>2. *It would be advisable to…*<br>3. *The school should consider…* |
@@ -196,8 +205,8 @@ Un informe se diferencia claramente de un ensayo en el formato: usa **títulos y
 
 !!! quote frases "💬 Frases clave para memorizar"
 
-    | Parte | Frases |
-    |-------|--------|
+    | | |
+    |---|---|
     | **Introducción** | 1. *I am writing to complain about…*<br>2. *I am writing to express my dissatisfaction with…*<br>3. *I am writing regarding an order I placed on…* |
     | **El problema** | 1. *I am extremely disappointed with…*<br>2. *This is not what I expected.*<br>3. *To make matters worse, …* |
     | **La solución** | 1. *I would like a replacement / a full refund.*<br>2. *I trust you will resolve this matter promptly.*<br>3. *If you don't…, I will be forced to…* |
@@ -210,6 +219,60 @@ Un informe se diferencia claramente de un ensayo en el formato: usa **títulos y
     3. **Hechos concretos:** fechas, número de pedido, producto y qué ocurrió exactamente.
     4. **Pide una solución clara y realista** (reembolso, sustitución, disculpa).
     5. **Despedida coherente con el saludo:** *Dear Sir or Madam → Yours faithfully*; *Dear Mr Smith → Yours sincerely*.
+
+## 👔 Informal vs formal
+
+El registro depende de **a quién te diriges**. Si eres demasiado informal con un profesor, un jefe o una empresa, puedes sonar maleducado; si eres demasiado formal con un amigo, suenas raro. Elige el registro al leer la tarea y **mantenlo de principio a fin**: mezclar los dos (empezar con *Dear Sir or Madam* y despedirte con *Bye!*) es el error más típico.
+
+!!! success estructura "De informal a formal: los cambios clave"
+
+    | | 😊 Informal | 👔 Formal |
+    |---|---|---|
+    | **Contracciones** | *I'm, can't, it's* | *I am, cannot, it is* |
+    | **Vocabulario** | *kids, a lot of, stuff, get* | *children, numerous, factors, receive* |
+    | **Phrasal verbs** | *ask for, find out* | *request, discover* |
+    | **Peticiones** | *Can you…? · I want…* | *Could / Would you…? · I would like…* |
+    | **Preguntas** | *Where's the office?* | *Could you tell me where the office is?* |
+    | **Hablar al lector** | *As you can see…* | Pasiva: *It is widely believed…* |
+    | **Opinión** | *This is totally crazy.* | *Evidence suggests that…* |
+    | **Frases** | Cortas y directas | Más largas, educadas e impersonales |
+
+!!! quote frases "💬 Frases formales para memorizar"
+
+    | | |
+    |---|---|
+    | **Abrir** | 1. *I am writing to ask about…*<br>2. *I am writing with regard to…*<br>3. *I am writing to let you know that…* |
+    | **Pedir** | 1. *I would like to…*<br>2. *Would it be possible to…?*<br>3. *I would be grateful if you could…* |
+    | **Disculparse** | 1. *Unfortunately, I will be unable to attend…*<br>2. *…due to a prior commitment.*<br>3. *I apologise for any inconvenience.* |
+    | **Cerrar** | 1. *Thank you very much for your help.*<br>2. *Please let me know if…*<br>3. *I look forward to hearing from you.* |
+
+!!! quote frases "💬 Conectores formales para argumentar"
+
+    | | |
+    |---|---|
+    | **Introducing pros** | *On the one hand, … / One major advantage of… is… / Proponents argue that…* |
+    | **Introducing cons** | *On the other hand, … / A major drawback is… / Critics contend that…* |
+    | **Adding arguments** | *Furthermore, … / Moreover, … / In addition to this, … / What is more, …* |
+    | **Giving examples** | *For instance, … / A clear example is… / This is illustrated by…* |
+    | **Concluding** | *All things considered, … / On balance, … / Taking everything into account, …* |
+
+**Email y cartas, parte por parte**
+
+| | 😊 Informal (amigo o familiar) | 👔 Formal (empresa, institución o desconocido) |
+|---|---|---|
+| **Saludo** | *Hi Anna,* / *Dear John,* | *Dear Sir or Madam,* / *Dear Mr Smith,* |
+| **Apertura** | *How are you? Thanks for your last email.*<br>*I hope you're doing well.* | *I am writing to enquire about…*<br>*I am writing with regard to…* |
+| **Cuerpo** (1-2 párrafos) | Lenguaje coloquial, contracciones (*I'm, don't, can't*), frases cortas | Sin contracciones, vocabulario preciso, tono neutro y respetuoso |
+| **Cierre** | *Write back soon!*<br>*Can't wait to hear from you.* | *I look forward to hearing from you.*<br>*Please do not hesitate to contact me.* |
+| **Despedida** | *Best,* / *Take care,* / *Love,* | *Yours faithfully,* (si no sabes su nombre)<br>*Yours sincerely,* (si sabes su nombre) |
+
+??? tip "Usos avanzados (B2/C1)"
+
+    - **Inversión para dar énfasis** tras adverbios negativos (*never, rarely, not only, under no circumstances*):
+    > *I have never seen such a mess.* → **Never have I seen** such a mess.
+    - **Nominalización:** convertir el verbo en sustantivo da un tono más académico.
+    > *They decided to increase prices, so customers complained.* → *The **decision to increase prices** resulted in customer complaints.*
+    - **Fórmulas menos comunes** que se valoran en C1: *I would be most grateful if… · Should you require further information, …*
 
 ## 🎯 Rúbrica, consejos y errores
 
