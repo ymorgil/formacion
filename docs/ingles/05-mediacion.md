@@ -16,34 +16,50 @@
 
 ## ✍️ Mediación escrita
 
-Lees un texto corto (folleto, web, correo, anuncio, normas, reseñas…, **máx. 100 palabras**) y escribes un texto breve que lo **transmite o resume** para alguien concreto. **B1:** 35 min · **40-50 palabras** (ajústate siempre a lo que pida la tarea).
+Lees un texto corto (folleto, web, correo, anuncio, normas…, **máx. 100 palabras**) y escribes un mensaje que **transmite solo lo que necesita una persona concreta**, normalmente un amigo. **B1:** 35 min · **50-60 palabras**.
 
-!!! success estructura "Estructura · mediación escrita"
+!!! success estructura "1 · Antes de escribir (5 min)"
 
-    1. **Read the task** — ¿a quién escribes, por qué y para qué?
-    2. **Select** — subraya solo lo que necesita el destinatario.
-    3. **Opening** — saludo y formato que pide la tarea (email, nota, mensaje).
-    4. **Key information** — transmite o resume las ideas clave **con tus palabras**, en el registro adecuado.
-    5. **Closing** — cierre y despedida; revisa el número de palabras.
+    1. **Lee primero la situación y los puntos**, y después el texto fuente.
+    2. **Subraya solo lo que necesita esa persona.** Pregúntate: *"¿Esto le afecta a ÉL?"*. Si no, táchalo (reuniones, fiestas, niños, datos sobre ti…).
+    3. **Fíjate en el detalle de la situación:** *"viene en bici"*, *"le encanta nadar"*, *"solo por la tarde"*. Ahí está la clave para elegir qué contar.
 
-!!! quote frases "💬 Frases clave para memorizar"
+!!! success estructura "2 · Al escribir: plantilla de 55 palabras"
 
-    | | |
+    ```
+    Hi [name],                           ← 2 palabras
+    [Thanks / Welcome] ...!              ← 3-5
+    Punto 1 (1 frase)                    ← ~12
+    Punto 2 (1-2 frases)                 ← ~15
+    Punto 3 (1 frase)                    ← ~12
+    If there's a problem, call X: [nº]   ← ~8
+    See you! / Enjoy! + [Your name]      ← 2-3
+    ```
+
+!!! quote frases "3 · Trucos para parafrasear sin pensar"
+
+    | Texto fuente (norma) | Tú (a un amigo) |
     |---|---|
-    | **Opening** | 1. **Formal:** *Dear Manager,*<br>2. **Informal:** *Hi Tom,*<br>3. **Purpose:** *Here is a summary of… / I'm writing to tell you about…* |
-    | **Key information** | 1. **Main idea:** *The main point is that…*<br>2. **Source:** *According to the text / the reviews, …*<br>3. **Positive and negative:** *People praise… However, they complain about…* |
-    | **Simplifying** | 1. **Reformulating:** *In other words, …*<br>2. **Explaining:** *This means that…*<br>3. **Summing up:** *Overall, …* |
-    | **Closing** | 1. **Offering help:** *Let me know if you need more information.*<br>2. **Formal:** *Best regards,*<br>3. **Informal:** *Take care,* |
+    | *must / should / are required to* | *Remember to… / Please…* |
+    | *must not / is not allowed* | *Don't… / You can't…* |
+    | *is open from… to…* | *You can [verbo] from… to…* |
+    | *it will not work / closed* | *…won't work, so…* (añade un consejo: *use the stairs*) |
+    | *contact us / call us* | *call [persona / lugar]* |
+    | *immediately* | *straight away* |
+    | *after 8 pm* | *in the evening, after 8* |
 
-!!! tip consejos "💡 5 consejos"
+    **Copia siempre** horas, días, precios y teléfonos. **Cambia** el verbo y la estructura.
 
-    1. **Selecciona:** solo la información que necesita el destinatario, no todo el texto.
-    2. **Reformula y simplifica:** frases cortas, palabras sencillas y nada de frases copiadas.
-    3. **Fragmenta:** si algo es complejo, divídelo en partes.
-    4. **Adapta registro y formato:** a un jefe, nota formal; a un amigo, mensaje cercano.
-    5. **Cuenta palabras:** quédate dentro del rango pedido; pasarte o quedarte corto penaliza.
+!!! tip consejos "4 · Últimos 3 minutos: revisa esto"
 
-??? example "Modelo resuelto: resumen de reseñas de un gimnasio (45 palabras)"
+    - [ ] Saludo + despedida + nombre.
+    - [ ] Ninguna frase empieza con *I'm writing to…* (eso es de carta formal).
+    - [ ] *can / can't / don't* bien usados.
+    - [ ] Mayúsculas en nombres propios.
+    - [ ] Cuenta las palabras: **entre 50 y 60**. Si te pasas, quita adjetivos o el *"Thanks for…"*.
+
+??? example "Otro modelo: resumen formal para un jefe (tarea de 40-50 palabras)"
+
 
     **Tarea:** trabajas en un gimnasio y tu jefe te pide un resumen (40-50 palabras) de las reseñas de los clientes en un foro, con los aspectos positivos y negativos principales.
 
@@ -54,16 +70,6 @@ Lees un texto corto (folleto, web, correo, anuncio, normas, reseñas…, **máx.
     Best regards.
 
     **Por qué funciona:** 45 palabras exactas, formato de nota breve al jefe, vocabulario B1 claro y solo lo positivo y lo negativo clave.
-
-??? note "Sinónimos para subir de nivel un texto"
-      * good → **beneficial, advantageous, valuable, effective**
-      * bad → **detrimental, harmful, problematic, counterproductive**
-      * big → **significant, substantial, considerable**
-      * important → **crucial, essential, fundamental, paramount**
-      * a lot of → **numerous, a considerable number of, a wide range of**
-      * think → **believe, argue, maintain, contend**
-      * show → **demonstrate, reveal, indicate, highlight**
-      * get → **obtain, acquire, achieve**
 
 ## 🗣️ Mediación oral
 
