@@ -506,3 +506,28 @@ La sensación subjetiva de "voy mejorando" no siempre coincide con el progreso r
 | [Speak English With Mr. Duncan](https://www.youtube.com/@DuncaninChina){target="_blank"} | Profesor británico que emite en directo tres días por semana. Clases sobre slang, noticias, cultura y más |
 | [Business English Pod](https://www.youtube.com/@businessenglishpod){target="_blank"} | Para inglés profesional: reuniones, presentaciones, negociaciones, finanzas y vocabulario corporativo |
 | [Amigos Ingleses](https://www.youtube.com/@AmigosIngleses){target="_blank"} | Canal de una pareja inglés-española, vídeos de alta calidad explicados en español |
+
+### 🎵 Vistos en TikTok
+
+Apps y webs sacadas de mi [colección de inglés](https://www.tiktok.com/@yeraymorg/collection/Ingles-7625047540051806998){target="_blank"} (207 vídeos), ordenadas por la destreza que ayudan a practicar.
+
+| Destreza | Recurso | Descripción |
+|---|---|---|
+| Speaking | [Talkio AI](https://www.talkio.ai/es){target="_blank"} | Conversación por voz con tutores de IA |
+| Speaking | [Stimuler](https://stimuler.tech/){target="_blank"} | Corrige pronunciación, fluidez y vocabulario; orientada a IELTS |
+| Speaking | [TalkEasy](https://www.talk-easy.com/){target="_blank"} | Conversación guiada por IA en sesiones de 5 a 20 minutos |
+| Speaking | [Gemini Live](https://gemini.google.com/){target="_blank"} | Modo conversación de Gemini usado como profesor |
+| Reading y listening | [The Fable Cottage](https://www.thefablecottage.com/){target="_blank"} | Cuentos bilingües con audio británico y americano |
+| Listening y vocabulario | [LyricFluent](https://lyricfluent.com/){target="_blank"} | Canciones con traducción y pronunciación palabra por palabra |
+
+??? note "Vídeos pendientes de revisar"
+
+    Anuncian un recurso, pero el nombre solo aparece dentro del vídeo.
+
+    | Tema | Cuentas |
+    |---|---|
+    | Exámenes y cursos oficiales | [@minervacherto](https://www.tiktok.com/@minervacherto) (simulador Cambridge y web de la UE), [@trabajarporelmundo](https://www.tiktok.com/@trabajarporelmundo) (B1 gratis de la UE), [@lasouenglish](https://www.tiktok.com/@lasouenglish) |
+    | Speaking | [@gen_ibujes_polgt](https://www.tiktok.com/@gen_ibujes_polgt), [@fluidoentresmeses](https://www.tiktok.com/@fluidoentresmeses) (20 webs y 8 canales) |
+    | Listening | [@askiusmi.english](https://www.tiktok.com/@askiusmi.english) (podcasts) |
+    | Webs y apps | [@mago.jp](https://www.tiktok.com/@mago.jp), [@maria.fon6](https://www.tiktok.com/@maria.fon6), [@carmen.charlysway](https://www.tiktok.com/@carmen.charlysway), [@conquerlanguages](https://www.tiktok.com/@conquerlanguages), [@speakinglab_mx](https://www.tiktok.com/@speakinglab_mx), [@ximear444](https://www.tiktok.com/@ximear444), [@mariaspeaksenglish](https://www.tiktok.com/@mariaspeaksenglish), [@silsatteaching](https://www.tiktok.com/@silsatteaching), [@lyrigo.aprendeingles](https://www.tiktok.com/@lyrigo.aprendeingles) (app Lyrigo, sin verificar) |
+    | Aprender con IA | [@ia_paraestaraldia](https://www.tiktok.com/@ia_paraestaraldia) |

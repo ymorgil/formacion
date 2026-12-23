@@ -1,4 +1,4 @@
-site_name: Mis apuntes
+site_name: FORMACIÓN
 site_url: https://ymorgil.github.io/formacion/
 
 theme:
@@ -7,14 +7,14 @@ theme:
    # logo: assets/favicon.svg
    palette:
       - scheme: default
-        primary: green
-        accent: indigo
+        primary: cyan
+        accent: cyan
         toggle:
            icon: material/toggle-switch-off-outline
            name: Modo oscuro
       - scheme: slate
         primary: pink
-        accent: green
+        accent: cyan
         toggle:
            icon: material/toggle-switch
            name: Modo claro
@@ -35,30 +35,16 @@ nav:
    - AWS:
         - Listado: AWSedu/01-listado.md
         - Cursos: AWSedu/03cursosaws.md
-        - lab: AWSedu/02-lab-ec2.md
-        - Engieneering: AWSedu/04engienering.md
-        - Engieneering-lab04: AWSedu/engineerdata-labmod4.md
    - Trade:
-        - 00 Introducción: trade/00-introduccion.md
-        - 01 Tipos de activos: trade/01-tipos-de-activos.md
-        - 02 Órdenes y mercados: trade/02-ordenes-y-mercados.md
-        - 03 Riesgo, diversificación y fiscalidad: trade/03-riesgo-diversificacion-fiscalidad.md
-        - 04 Glosario y primeros pasos: trade/04-glosario-primeros-pasos.md
+        - Conceptos: trade/01-conceptos.md
+        - Operar: trade/02-operar.md
+        - Riesgo e impuestos: trade/03-riesgo.md
    - Criptomonedas:
-        - 00 Introducción y blockchain: criptomonedas/00-introduccion-blockchain.md
-        - 01 Monederos y wallets: criptomonedas/01-monederos-wallets.md
-        - 02 Exchanges, seguridad y regulación: criptomonedas/02-exchanges-seguridad-regulacion.md
-        - 03 Tipos de criptoactivos: criptomonedas/03-tipos-de-criptoactivos.md
-        - 04 Primeros pasos prácticos: criptomonedas/04-primeros-pasos-practicos.md
-   - eXeLearning:
-        - 00 Introducción: exelearning/00-introduccion.md
-   - TikTok:
-        - Apps y recursos (colección Inglés): tiktok/README.md
-   - Webvilla:
-        - Estandares: webvilla/01webconf.md
-        - Tarjeta de noticia: webvilla/tarjeta-noticia.md
-        - Inicio: webvilla/index.md
-        - MCP, Claude Code y Claude en Chrome: webvilla/claude-chrome-divi.md
+        - Conceptos: criptomonedas/01-conceptos.md
+        - Monederos: criptomonedas/02-monederos.md
+        - Comprar: criptomonedas/03-comprar.md
+   - eXeLearning: exelearning/index.md
+   - Webvilla: webvilla/index.md
    - Prompts:
         - Inglés: prompt/pro-ingles.md
 
@@ -83,3 +69,5 @@ markdown_extensions:
    - pymdownx.inlinehilite
    - pymdownx.tabbed:
         alternate_style: true
+   - pymdownx.tasklist:
+        custom_checkbox: true
