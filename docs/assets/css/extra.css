@@ -316,3 +316,26 @@ Cursos AWS: totales del curso y módulos en cajitas
 .md-typeset .mod-card summary::after { top: .15rem; right: 0; }
 .md-typeset .mod-card details ul { margin: .3rem 0 0; }
 .md-typeset .mod-card details li { margin: 0 0 .1rem .8rem; text-align: left; }
+
+/*--------------------------------------------------------------------------------------------------------------------
+Speaking · Para subir nota: una cajita numerada por idea
+--------------------------------------------------------------------------------------------------------------------*/
+.md-typeset .nota-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .9rem; margin: 1rem 0 1.5rem; }
+.md-typeset .nota-card {
+  --nota-bd: #b9c1cc;
+  border: 2px solid var(--nota-bd); border-radius: 14px; box-shadow: 4px 4px 0 var(--nota-bd);
+  background: var(--md-default-bg-color); padding: .8rem 1rem; font-size: .75rem;
+}
+[data-md-color-scheme="slate"] .md-typeset .nota-card { --nota-bd: #4a5160; background: #22252c; }
+.md-typeset .nota-tit { font-weight: 800; font-size: .85rem; line-height: 1.35; }
+.md-typeset .nota-num {
+  display: inline-block; min-width: 1.4rem; margin-right: .4rem; border-radius: 6px; text-align: center;
+  background: var(--md-primary-fg-color); color: var(--md-primary-bg-color);
+}
+.md-typeset .nota-card ul { margin: .5rem 0; }
+.md-typeset .nota-card ul li { margin-bottom: .2rem; text-align: left; }
+.md-typeset .nota-card p { margin: .3rem 0 0; text-align: left; }
+.md-typeset .nota-mal { color: #c0392b; }
+.md-typeset .nota-bien { color: #1e7e4f; }
+[data-md-color-scheme="slate"] .md-typeset .nota-mal { color: #ff9c8f; }
+[data-md-color-scheme="slate"] .md-typeset .nota-bien { color: #7ddba6; }

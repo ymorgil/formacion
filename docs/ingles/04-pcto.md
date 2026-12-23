@@ -57,6 +57,29 @@ Hablas tú solo sobre un tema de la tarjeta.
 
     > **Error típico:** limitarse a listar objetos (*There is a table. There is a chair.*) sin conectar ideas ni interpretar.
 
+### Para subir nota
+
+<div class="nota-grid">
+<div class="nota-card">
+<div class="nota-tit"><span class="nota-num">1</span>Errores repetidos de verbos tras «prefer»</div>
+<ul>
+<li><b>prefer + -ing</b> o <b>prefer + to + verbo</b>, nunca el verbo solo.</li>
+<li>Para comparar dos acciones: <b>prefer + -ing + to + -ing</b> (no <i>than</i>).</li>
+</ul>
+<p class="nota-mal">❌ I prefer watch films at home than go to the cinema.</p>
+<p class="nota-bien">✅ I prefer watching films at home to going to the cinema.</p>
+</div>
+<div class="nota-card">
+<div class="nota-tit"><span class="nota-num">2</span>Comparativos</div>
+<ul>
+<li>Adjetivo corto: <b>-er + than</b>. Largo: <b>more + adjetivo + than</b>. Nunca los dos juntos.</li>
+<li>Irregulares: <b>good → better</b>, <b>bad → worse</b>.</li>
+</ul>
+<p class="nota-mal">❌ Series are more better and more short that films.</p>
+<p class="nota-bien">✅ Series are better and shorter than films.</p>
+</div>
+</div>
+
 ## T2 Conversación
 
 Conversas con otro candidato (o con el examinador). Se evalúa **mantener una conversación real**: escuchar, reaccionar y construir sobre lo que dice el otro, no soltar dos monólogos seguidos. **B1:** 3 min de preparación + 4-5 min (parejas) · **B2:** 3 min + 6-7 min.
