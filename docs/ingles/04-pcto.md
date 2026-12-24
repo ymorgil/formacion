@@ -13,18 +13,18 @@ Hablas tú solo sobre un tema de la tarjeta.
     1. **Introduction** — saluda, di tu nombre y el tema; si la tarjeta plantea una pregunta, respóndela.
     2. **Main point 1** — tu primera idea, con un ejemplo.
     3. **Main point 2** — tu segunda idea, con otro ejemplo; enlázala con la anterior.
-    4. **Your opinion** — di qué piensas (y, si puedes, con una opinión fuerte).
-    5. **Conclusion** — resume en una frase y cierra dando las gracias.
+    4. **Your opinion** — di qué piensas (y, si puedes, con una opinión fuerte) y resume en una frase.
+    5. **Conclusion** — cierra dando las gracias.
 
 !!! quote frases "💬 Frases clave para memorizar"
 
     | | |
     |---|---|
-    | **Introduction** | 1. **How to start:** *Good morning. My name is ___ and today I'm going to talk about ___.*<br>2. **Answering the question:** *To answer the question, I think that…* |
-    | **Main point 1** | 1. **Introducing a point:** *First of all, I would like to point out… / The main problem is…*<br>2. **Giving an example:** *For example, …*<br>3. **Personal experience:** *When I was younger… but now…* |
-    | **Main point 2** | 1. **Moving to the next point:** *This leads directly to my next point.*<br>2. **Moving to the next point:** *Let's now move on to…*<br>3. **Adding more:** *Moreover, … / Another example of this is…* |
-    | **Your opinion** | 1. **Giving your opinion:** *As I see it, … / It seems to me that…*<br>2. **Giving a strong opinion:** *I strongly believe that…*<br>3. **Giving advice:** *My advice would be…* |
-    | **Conclusion** | 1. **Concluding:** *To sum up, …*<br>2. **Final sentence:** *That is all I wanted to say about this topic. Thank you for listening.* |
+    | **Introduction** | 1. **How to start:** *Good morning. My name is ___ and today I'm going to talk about ___.*<br>2. **Opinión clara:** *Personally, I think [opinión], because [razón principal].*<br>3. **Elegir entre dos cosas:** *To be honest, I prefer [X], but [Y] is also good for [situación].* |
+    | **Main point 1** | 1. **Presentar la idea:** *First of all, I'd like to point out that…*<br>2. **Razón:** *The main reason is that…*<br>3. **Ejemplo personal:** *For example, last year I… / When I was younger… but now…*<br>4. **Consecuencia:** *That's why… / So…* |
+    | **Main point 2** | 1. **Cambiar de punto:** *Let's now move on to… / On the other hand, …* (si es lo contrario)<br>2. **Razón:** *This is because…*<br>3. **Ejemplo personal:** *Another example of this is… / In my case, …*<br>4. **Añadir y cerrar:** *Moreover, … / As a result, …* |
+    | **Your opinion** | 1. **Giving your opinion:** *As I see it, … / It seems to me that… / From my point of view, …*<br>2. **Giving a strong opinion:** *I strongly believe that…*<br>3. **Giving advice:** *In my opinion, people should [consejo], because [razón].*<br>4. **Summing up:** *To sum up, as I said at the beginning, I'm convinced that…* |
+    | **Conclusion** | 1. **Final sentence:** *That's all I wanted to say about this topic. Thank you for listening.* |
 
 !!! tip consejos "💡 5 consejos"
 
