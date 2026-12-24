@@ -13,7 +13,7 @@ Hablas tú solo sobre un tema de la tarjeta.
     1. **Introduction** — saluda, di tu nombre y el tema; si la tarjeta plantea una pregunta, respóndela.
     2. **Main point 1** — tu primera idea, con un ejemplo.
     3. **Main point 2** — tu segunda idea, con otro ejemplo; enlázala con la anterior.
-    4. **Your opinion** — di qué piensas (y, si puedes, con una opinión fuerte) y resume en una frase.
+    4. **Your opinion** — resume tu idea en una frase, da un consejo y di qué piensas.
     5. **Conclusion** — cierra dando las gracias.
 
 !!! quote frases "💬 Frases clave para memorizar"
@@ -23,7 +23,7 @@ Hablas tú solo sobre un tema de la tarjeta.
     | **Introduction** | 1. **How to start:** *Good morning. My name is ___ and today I'm going to talk about ___.*<br>2. **Opinión clara:** *Personally, I think [opinión], because [razón principal].*<br>3. **Elegir entre dos cosas:** *To be honest, I prefer [X], but [Y] is also good for [situación].* |
     | **Main point 1** | 1. **Presentar la idea:** *First of all, I'd like to point out that…*<br>2. **Razón:** *The main reason is that…*<br>3. **Ejemplo personal:** *For example, last year I… / When I was younger… but now…*<br>4. **Consecuencia:** *That's why… / So…* |
     | **Main point 2** | 1. **Cambiar de punto:** *Let's now move on to… / On the other hand, …* (si es lo contrario)<br>2. **Razón:** *This is because…*<br>3. **Ejemplo personal:** *Another example of this is… / In my case, …*<br>4. **Añadir y cerrar:** *Moreover, … / As a result, …* |
-    | **Your opinion** | 1. **Giving your opinion:** *As I see it, … / It seems to me that… / From my point of view, …*<br>2. **Giving a strong opinion:** *I strongly believe that…*<br>3. **Giving advice:** *In my opinion, people should [consejo], because [razón].*<br>4. **Summing up:** *To sum up, as I said at the beginning, I'm convinced that…* |
+    | **Your opinion** | 1. **Summing up:** *To sum up, as I said at the beginning, I'm convinced that…*<br>2. **Giving advice:** *In my opinion, people should [consejo], because [razón].*<br>3. **Giving your opinion:** *From my point of view, … / As I see it, …* |
     | **Conclusion** | 1. **Final sentence:** *That's all I wanted to say about this topic. Thank you for listening.* |
 
 !!! tip consejos "💡 5 consejos"
