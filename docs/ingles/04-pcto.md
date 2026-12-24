@@ -82,7 +82,7 @@ Hablas tú solo sobre un tema de la tarjeta.
 
 ## T2 Conversación
 
-Conversas con otro candidato (o con el examinador). Se evalúa **mantener una conversación real**: escuchar, reaccionar y construir sobre lo que dice el otro, no soltar dos monólogos seguidos. **B1:** 3 min de preparación + 4-5 min (parejas) · **B2:** 3 min + 6-7 min.
+Conversas con otro candidato (o con el examinador). Se evalúa **mantener una conversación real**: escuchar, reaccionar y construir sobre lo que dice el otro, no soltar dos monólogos seguidos. **B1:** 3 min de preparación + 4-5 min (parejas) o 5-6 min (grupos de tres) · **B2:** 3 min + 6-7 min.
 
 !!! success estructura "Estructura · conversación"
 
@@ -117,6 +117,81 @@ Conversas con otro candidato (o con el examinador). Se evalúa **mantener una co
     **Examinador:** Do you think this could change in the future?
 
     **Candidato:** That's a fair point. **(reacciona antes de responder)** I'd say hybrid models are probably the way forward, combining the best of both.
+
+!!! success estructura "⏱️ Cómo es la prueba (B1)"
+
+    | | |
+    |---|---|
+    | **Tiempo** | **Parejas:** 4-5 min · **Grupos de tres:** 5-6 min, repartidos por igual. Ni menos ni más de lo marcado. |
+    | **Reparto** | Habla mirando a tu compañero, no al examinador. Ni hablar poco ni acaparar. |
+    | **Lengua** | 1. **Frases desarrolladas**, no listas de palabras.<br>2. **Ideas unidas con conectores**, sin repetirte.<br>3. **Vocabulario del tema** y gramática de B1, más allá de lo básico. |
+
+    **Las 3 fases** (los 5 pasos de arriba, agrupados):
+
+    1. **Introduction** (*Open*) — saluda y abre el tema: *Good afternoon! Have you heard about…?*
+    2. **Body** (*Ask, React, Keep it going*) — argumentos enlazados, contrastes y preguntas.
+    3. **Conclusion** (*Close*) — acuerdo final y despedida natural: *So finally, what will we do? See you!*
+
+!!! quote frases "🔗 Conectores y frases por función"
+
+    | Para qué | Expresiones |
+    |---|---|
+    | **Ordenar ideas** | *First of all, Firstly, Secondly, Then, Next, Finally, Lastly* |
+    | **Añadir** | *In addition, What's more, Moreover, Added to this* |
+    | **Contrastar** | *However, On the other hand, Although…* |
+    | **Llegar a un acuerdo** | *So finally, what will we do? / Why don't we…?* |
+    | **Despedirse** | *Well, I have to leave. I have an appointment. See you!* |
+
+    > **Ojo:** *although* une dos frases (*Although it's cheaper, it's less comfortable*); *however* empieza frase y lleva coma (*However, it's less comfortable*). Para cerrar el acuerdo también suena muy natural *So, what shall we do?*
+
+!!! question tipos "✅ Qué hacer y ❌ qué evitar"
+
+    | ✅ Haz | ❌ Evita |
+    |---|---|
+    | **Notas cortas:** solo palabras clave. | **Leer un guion:** nunca escribas el discurso entero. |
+    | **Tono educado** durante toda la tarea. | **Respuestas de una palabra:** desarrolla siempre. |
+    | **Voz clara:** que te oigan los examinadores. | **Quedarte en un solo punto:** trata todos los de la tarjeta. |
+    | **Escucha activa:** enlaza con lo que dice tu compañero. | **Pausas largas y jerga** (*slang*). |
+
+!!! tip consejos "📝 Los 3 minutos de preparación"
+
+    1. **Palabras clave por puntos:** una o dos por cada idea de la tarjeta, sin frases completas.
+    2. **Preguntas preparadas:** lleva 2 o 3 para tu compañero (*What about you? / Which one would you prefer? / Don't you think that…?*).
+    3. **Contacto visual:** las notas son para un vistazo; levanta la mirada al hablar.
+
+??? example practica "🧳 Tarea de ejemplo: Travel options (Student A)"
+
+    **Situación:** un amigo común os pide consejo: ¿viajar por su cuenta o en un viaje organizado? Comenta con el Student B las ventajas y desventajas de las dos opciones.
+
+    - **Idea 1:** *Personalised itinerary* (itinerario a tu medida).
+    - **Idea 2:** *Opportunities to practise foreign language skills* (practicar idiomas).
+    - **Tiempo:** 3 min de preparación individual + 4-5 min de interacción.
+
+    **Notas que llevaría:** `own plan / free time` · `speak English: hotels, shops` · `but: more work, alone` · `ask B: tour? safer?`
+
+    **Modelo corto** (en el examen hay que alargarlo hasta los 4-5 min):
+
+    **A:** Good afternoon! Have you heard about Marta's trip? She doesn't know whether to travel on her own or on a guided tour. **(saluda y abre el tema)**
+
+    **B:** Yes, she told me! I think a guided tour is easier, because everything is organised.
+
+    **A:** That's a fair point. **(reacciona)** However, if she travels on her own, she can plan a personalised itinerary and stay longer in the places she likes. **(contraste + idea 1)** What do you think? **(cede el turno)**
+
+    **B:** I agree, but planning everything takes a lot of time.
+
+    **A:** You're right, that's a disadvantage. **(desventaja)** What's more, she would have to speak English in hotels and shops, so it's a great opportunity to practise. **(añade + idea 2)** Don't you think that's important for her?
+
+    **B:** Yes, although she might feel lonely or have problems.
+
+    **A:** So finally, what will we do? Why don't we tell her to travel on her own, but book a guided tour for one day? **(busca el acuerdo)**
+
+    **B:** Great idea! Let's tell her tonight.
+
+    **A:** Perfect. Well, I have to leave. I have an appointment. See you! **(se despide)**
+
+!!! info "🎬 Vídeo"
+
+    [B1 English EOI exam: tips for interactions](https://www.youtube.com/watch?v=SlBjmDCcbhA){target="_blank"}, del canal @natalialzam. Fíjate en cómo se ceden el turno y en cómo llegan a un acuerdo. Como referencia de Cambridge, busca en YouTube *B1 Preliminary Speaking Test Kenza and Mohammed*.
 
 
 ## Rúbricas (B1)
