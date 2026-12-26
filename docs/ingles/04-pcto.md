@@ -26,6 +26,16 @@ Hablas tú solo sobre un tema de la tarjeta.
     | **Your opinion** | 1. **Summing up:** *To sum up, as I said at the beginning, I'm convinced that…*<br>2. **Giving advice:** *In my opinion, people should [consejo], because [razón].*<br>3. **Giving your opinion:** *From my point of view, … / As I see it, …* |
     | **Conclusion** | 1. **Final sentence:** *That's all I wanted to say about this topic. Thank you for listening.* |
 
+??? quote frases "💬 Frases clave para memorizar · Parte 2"
+
+    | | |
+    |---|---|
+    | **(1)** | *Good morning. My name is ___ and today I'm going to talk about ___.*<br>*Personally, I think [opinión], because [razón principal].*<br>*To be honest, I prefer [X], but [Y] is also good for [situación].* |
+    | **(2)** | *First of all, I'd like to point out that…*<br>*For example, last year I…*<br>*When I was younger… but now…*<br>*That's why…*<br>*So…* |
+    | **(3)** | *Let's now move on to…*<br>*On the other hand, …*<br>*On the other hand, living in a village has advantages and disadvantages.*<br>*The best thing is that… However, the main disadvantage is that…*<br>*Personally, I would definitely recommend it, because…*<br>*Another example of this is…*<br>*In my case, …*<br>*Moreover, …*<br>*As a result, …* |
+    | **(4)** | *To sum up, as I said at the beginning, I'm convinced that…*<br>*In my opinion, people should [consejo], because [razón].*<br>*From my point of view, …*<br>*As I see it, …* |
+    | **(5)** | *That's all I wanted to say about this topic. Thank you for listening.* |
+
 !!! tip consejos "💡 5 consejos"
 
     1. **Lee bien las instrucciones** y toca todos los puntos de la tarjeta.

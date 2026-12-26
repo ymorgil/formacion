@@ -226,6 +226,10 @@ Cajas de colores también en su versión plegable (??? estructura / frases / con
 .md-typeset details.consejos > summary::before, .md-typeset details.tipos > summary::before,
 .md-typeset details.estructura > summary::after, .md-typeset details.frases > summary::after,
 .md-typeset details.consejos > summary::after, .md-typeset details.tipos > summary::after { background-color: var(--yer-c); }
+.md-typeset details.frases .md-typeset__table { width: 100% !important; }
+.md-typeset details.frases table { width: 100% !important; border-radius: 6px; overflow: hidden; background: #fff; }
+.md-typeset details.frases td:first-child { white-space: nowrap; }
+[data-md-color-scheme="slate"] .md-typeset details.frases table { background: transparent; }
 .md-typeset details.estructura strong, .md-typeset details.consejos strong { color: var(--yer-c); }
 [data-md-color-scheme="slate"] .md-typeset details.estructura, [data-md-color-scheme="slate"] .md-typeset details.frases,
 [data-md-color-scheme="slate"] .md-typeset details.consejos, [data-md-color-scheme="slate"] .md-typeset details.tipos {
